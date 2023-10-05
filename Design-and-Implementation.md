@@ -1,3 +1,1 @@
-login
-sign-up
-etc.
+### View
