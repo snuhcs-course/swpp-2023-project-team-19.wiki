@@ -1,7 +1,10 @@
 # View 
 
-## 1. Signup Page
-<Photo>
+## 1. Sign Up Page
+
+-----
+Putting the Signup Page here
+-----
 
 A new user can register a new account
 * User ID
