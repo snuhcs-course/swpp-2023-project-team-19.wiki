@@ -1,1 +1,15 @@
-### View ###
+# View 
+
+## 1. Signup Page
+<Photo>
+
+A new user can register a new account
+* User ID
+* User password
+* Password confirmation 
+* Collecting optional information
+
+
+## 2. Login Page
+A registered user can login via login page. User should input their user ID and password in each section. Then, user need to click in the Login button
+
