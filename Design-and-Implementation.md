@@ -4,10 +4,10 @@
 
 Putting the Signup Page Image here
 
-A new user can register a new account
+A new user can register a new account via Sign Up page. This page includes these sections: 
 * User ID
 * User password
-* Password confirmation 
+* Password confirmation
 * Collecting optional information
 
 
