@@ -101,7 +101,7 @@ Rev. 1.0 2023-10-08 - initial version
   3. The user is asked to confirm the deletion and clicks on the “Yes” button to confirm.
   4. "Event deleted" message is shown, and user is redirected to "Profile" page.
 * Exception:
-  1.  - 
+  1.  None
 * Acceptance test:
   1. When the user clicks on the "Delete" button, the user will be asked again for confirmation.
   2. When the user clicks on "Yes" button, "Event deleted" message is shown, and user is redirected to "Profile" page.
