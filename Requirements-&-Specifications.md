@@ -121,7 +121,7 @@ Rev. 1.0 2023-10-08 - initial version
 
 
 ### Events Page
-* Feature: **View the joined upcoming events **
+* Feature: **View the joined upcoming events**
 * Actor: User who wants to view the list of upcoming events that the user has applied for
 * Precondition: The user is logged in.
 * Trigger: The user navigates to the "Events" page or is redirected after applying for an event.
@@ -134,7 +134,7 @@ Rev. 1.0 2023-10-08 - initial version
 
 
 ### Event Creation Page
-* Feature: **Create new event **
+* Feature: **Create new event**
 * Actor: User who wants to organize a new event
 * Precondition: The user is logged in.
 * Trigger: The user navigates to the "Event Creation" page by clicking on “+” button.
