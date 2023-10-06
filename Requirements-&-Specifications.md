@@ -14,7 +14,7 @@ Rev. 1.0 2023-10-08 - initial version
 
 
 ## User Stories
-### 1. Sign-up page
+### Sign-up page
 * Feature: Sign up
 * Actor: New user
 * Precondition: The user is not registered.
@@ -49,15 +49,30 @@ Rev. 1.0 2023-10-08 - initial version
 * Precondition: The user is logged in.
 * Trigger: After the user is logged in or navigates to the 'Event Explorer' page
 * Scenario:
-  1. The user scrolls down to explore more available events.
-  2. The user select an event and enter 'Event View' page.
+  1. The page displays list of available events.
+  2. The user scrolls down to explore more available events.
+  3. The user selects an event and enters 'Event Info' page.
 * Exception:
   1. No available event at the moment.
 * Acceptance test:
   1. When the user navigates to the 'Event Explorer' page, a list of new available events should be shown on the page.  
-  2. When the user clicks on an event, the user should be able to navigate to 'Event View' page.
+  2. When the user clicks on an event, the user should be able to navigate to 'Event Info' page.
 
-### Page: Event View
+### Event Info Page
+* Feature: To view the details of an event
+* Actor: User who wants to view the detailed info of a certain event
+* Precondition: The user is logged in.
+* Trigger: The user clicks on an event in the 'Event Explorer' page.
+* Scenario:
+  1. The page displays details of an event: title, date, location, number of people, language, other descriptions.
+  2. The user selects an event and enters 'Event Info' page.
+* Exception:
+  1. No available event at the moment.
+* Acceptance test:
+  1. When the user navigates to the 'Event Explorer' page, a list of new available events should be shown on the page.  
+  2. When the user clicks on an event, the user should be able to navigate to 'Event Info' page.
+
+### Event View Page
 
 
 ### Page: Search
