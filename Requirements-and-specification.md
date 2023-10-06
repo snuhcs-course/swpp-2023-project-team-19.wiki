@@ -1,25 +1,20 @@
-# Document Revision History
+## Document Revision History
+Rev. 1.0 2023-10-08 - initial version
 
 
-
-# Project Abstract
-
+## Project Abstract
 
 
-
-# Customer
-
+## Customer
 
 
-
-
-# Competitive Landscape 
+## Competitive Landscape 
 
 
 
 
-# User Stories
-## Page: Sign-up
+## User Stories
+### Page: Sign-up
 * Feature: Sign up
 * Actors: User
 * Preconditions: The user is not registered
@@ -34,7 +29,7 @@
 * Acceptance test:
   1. When the user fills in user information and clicks on the "Sign up" button, the user should see the "Event Explorer" page.
 
-## Page: Log-in
+### Page: Log-in
 * Feature: Log in
 * Actors: User
 * Preconditions: The user is registered
@@ -48,7 +43,7 @@
 * Acceptance test:
   1. When the user fills in user information and clicks on the "Log in" button, the user is logged in and sees the "Event Explorer" page.
 
-## Page: Event Explorer
+### Page: Event Explorer
 * Feature: To explore available events
 * Actors: Users who are logged in
 * Preconditions: The user is logged in
@@ -63,17 +58,17 @@
 * Acceptance test:
   1. When the user fills in user information and clicks on the "Sign up" button, the user should see the "Event Explorer" page.
 
-## Page: Search
+### Page: Search
 
-## Page: Event creation
+### Page: Event creation
 
-## Page: Event View
+### Page: Event View
 
-## Page: My Page
+### Page: My Page
 
 
 
-# User Interface Requirements ###
+## User Interface Requirements
 
 
 
