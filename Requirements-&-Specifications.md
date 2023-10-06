@@ -27,7 +27,7 @@ Rev. 1.0 2023-10-08 - initial version
   2. Password and password confirm fields do not match.
   3. The user does not fill in all fields.
 * Acceptance test:
-  1. When the user fills in user information and clicks on the "Sign up" button, the user should see the "Event Explorer" page.
+  1. When the user fills in user information and clicks on the "Sign up" button, the user should see the "Home" page.
 
 ### Log-in page
 * Feature: Log in
@@ -41,13 +41,13 @@ Rev. 1.0 2023-10-08 - initial version
   1. The email does not exist.
   2. Password input does not match with the registered email's password.
 * Acceptance test:
-  1. When the user fills in user information and clicks on the "Log in" button, the user is logged in and sees the "Event Explorer" page.
+  1. When the user fills in user information and clicks on the "Log in" button, the user is logged in and sees the "Home" page.
 
-### Event Explorer page
+### Home page
 * Feature: To explore available events
 * Actor: User who wants to explore new available events randomly
 * Precondition: The user is logged in.
-* Trigger: After the user is logged in or navigates to the 'Event Explorer' page
+* Trigger: After the user is logged in or navigates to the "Home" page
 * Scenario:
   1. The page displays list of available events.
   2. The user scrolls down to explore more available events.
@@ -55,34 +55,34 @@ Rev. 1.0 2023-10-08 - initial version
 * Exception:
   1. No available event at the moment.
 * Acceptance test:
-  1. When the user navigates to the 'Event Explorer' page, a list of new available events should be shown on the page.  
-  2. When the user clicks on an event, the user should be able to navigate to 'Event Info' page.
+  1. When the user navigates to the "Home" page, a list of new available events should be shown on the page.  
+  2. When the user clicks on an event, the user should be able to navigate to "Event Info" page.
 
 ### Event Info Page
 * Feature: To view the details of an event
 * Actor: User who wants to view the detailed info of a certain event
 * Precondition: The user is logged in.
-* Trigger: The user clicks on an event in the 'Event Explorer' page.
+* Trigger: The user clicks on an event in the "Home" page.
 * Scenario:
   1. The page displays details of an event: title, date, location, number of people, language, other descriptions.
-  2. The user scrolls to the bottom of the page, click on the 'Apply' button to join the event.
-  3. The user fills in name and contact details as prompted, clicks on the 'Apply' button to send the application.
+  2. The user scrolls to the bottom of the page, click on the "Apply" button to join the event.
+  3. The user fills in name and contact details as prompted, clicks on the "Apply" button to send the application.
 * Exception:
   1. The user does not fill in all the fields as required.
 * Acceptance test:
-  1. When the user clicks on the 'Apply' button, the user will be required to fill in name and contact details.
-  2. After filling in all the details and clicking on 'Apply' button, 'Application sent' alert is shown and user is redirected to 'Event View' page.
+  1. When the user clicks on the "Apply" button, the user will be required to fill in name and contact details.
+  2. After filling in all the details and clicking on "Apply" button, "Application sent" alert is shown and user is redirected to "Events" page.
 
-### Event View Page
-
-
-### Page: Search
-
-### Page: Event creation
+### Events Page
 
 
+### Search Page
 
-### Page: My Page
+### Event Creation Page
+
+
+
+### Profile Page
 
 
 
