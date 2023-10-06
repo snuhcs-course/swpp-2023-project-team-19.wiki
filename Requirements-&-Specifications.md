@@ -65,12 +65,13 @@ Rev. 1.0 2023-10-08 - initial version
 * Trigger: The user clicks on an event in the 'Event Explorer' page.
 * Scenario:
   1. The page displays details of an event: title, date, location, number of people, language, other descriptions.
-  2. The user selects an event and enters 'Event Info' page.
+  2. The user scrolls to the bottom of the page, click on the 'Apply' button to join the event.
+  3. The user fills in name and contact details as prompted, clicks on the 'Confirm' button to send the application.
 * Exception:
-  1. No available event at the moment.
+  1. The user does not fill in all the fields as required.
 * Acceptance test:
-  1. When the user navigates to the 'Event Explorer' page, a list of new available events should be shown on the page.  
-  2. When the user clicks on an event, the user should be able to navigate to 'Event Info' page.
+  1. When the user clicks on the 'Apply' button, the user will be required to fill in name and contact details.
+  2. After filling in all the details and clicking on 'Confirm' button, 'Application sent' alert is shown and user is redirected to 'Event View' page.
 
 ### Event View Page
 
