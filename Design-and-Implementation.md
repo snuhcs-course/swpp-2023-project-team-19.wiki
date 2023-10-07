@@ -1,3 +1,10 @@
+# System Architecture
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
+
+The diagram above shows the system architecture of the app "Gather Now". 
+
+The frontend such as page view will be implemented using Java in Android Studio. The backend will be built using Django and using MySQL as the model. Other external services such as Naver Map and Korea Address Search will be used to provide users with location service. 
+
 # View 
 
 ## 1. Sign Up Page
@@ -36,33 +43,60 @@ Registered user can login via the Login Page by filling in the email and user pa
 # Design Details
 ## Frontend Design
 
-**Frontend Components**
+### **Frontend Components**
 
-![Frontend_category drawio](https://github.com/snuhcs-course/swpp-2023-project-team-19/assets/50654006/14c23bf8-0d11-450f-ad82-d39d631dd0d3)
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_components.png]]
 
 Frontend Algorithms:
 1. signUp
+   * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the login page.
 2. login
+   * `isLoggedIn()`: Check if user is logged in.
+   * `onClickLoginButton(email: string, password; string)`: User login with email and password. If email and password do not match with any user, notify user that login is failed. If lofin is successful, redirect to home page.
+   * `onClickSignUpButton()`: Redirect to sign up page.
 3. header
 4. bottom_tab
-5. home
-6. post
-7. postCreate
-8. postApplyDisplay
-9. postJoined
-10. postDetail
-11. createSuccessful
-12. postApply
+   * `onClickSearchButton()`: Redirect to home page.
+   * `onClickCreateButton()`: Redirect to create event page.
+   * `onClickEventButton()`: Redirect to event home page.
+   * `onClickProfileButton()`: redirect to profile home page.
+5. searchHome:
+   * `onClickFilterButton()`: Open the filter tab.
+   * `onClickEventIcon()`: Open the postApply page.
+6. eventIcon
+   * `onClickEventIcon()`: Redirect to corresponding post apply page.
+7. eventCreate
+   * `isLoggedIn()`: Check if user is logged in.
+   * `onClickPostButton()`: Create post with data input by user. Notify user when required fields are empty. Confirm with user whether if they want to create the event If create is successful, show create successful message.
+8. eventApply
+   * `onClickApplyButton()`: Redirect to postApply page which has form for creating event to let user input event details.
+9. eventJoined
+   * `onClickCancelButton()`: Cancel application of the user. If cancellation is successful, show cancelled successful message.
+10. eventDetail
+    * `onClickDeleteButton()`: Delete event that was created by the user. If deletion is successful, show deleted successful message.
+11. createSuccessful:
+    * `onClickExitButton()`: Redirect to profile home page.
+12. applicationForm
+    * `onClickSendApplication()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
 13. applicationList
 14. application
-15. applicationSuccesssful
+15. applicationSuccesssful:
+    * `onClickExitButton()`: Redirect to event home page.
 16. eventHome
+    * `isLoggedIn()`: Check if user is logged in.
+    * `onClickPendingButton()`: Show corresponding pending event(s).
+    * `onClickConfirmedButton()`: Show corresponding confirmed event(s)
+    * `onClickEventIcon()`: Redirect to corresponding joinedEvent page.
 17. joinedEventCancel
+    * `onClickExitButton()`: Redirect to event home page.
 18. profileHome
+    * `onClickEventIcon()`: Redirect to corresponding postDetail page.
 19. hostedEventCancel
-20. searchHome
-21. searchResult
+    * `onClickExitButton()`: Redirect to profile home page.
+20. filter
+    * `onClickSearchButton()`: Redirect to search home page with event result matching the filter chosen by user.
+ 
 
-**Frontend Relations**
+### **Frontend Relations**
 
-![Frontend_class_diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-19/assets/50654006/ff1c5660-5fe9-43d7-86a7-bc97db79eeb1)
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
