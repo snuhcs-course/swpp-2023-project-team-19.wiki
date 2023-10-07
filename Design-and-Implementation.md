@@ -60,7 +60,7 @@ Frontend Algorithms:
    * `onClickCreateButton()`: Redirect to create event page.
    * `onClickEventButton()`: Redirect to event home page.
    * `onClickProfileButton()`: redirect to profile home page.
-5. searchHome:
+5. searchHome
    * `onClickFilterButton()`: Open the filter tab.
    * `onClickEventIcon()`: Open the postApply page.
 6. eventIcon
@@ -74,13 +74,15 @@ Frontend Algorithms:
    * `onClickCancelButton()`: Cancel application of the user. If cancellation is successful, show cancelled successful message.
 10. eventDetail
     * `onClickDeleteButton()`: Delete event that was created by the user. If deletion is successful, show deleted successful message.
-11. createSuccessful:
+11. createSuccessful
     * `onClickExitButton()`: Redirect to profile home page.
 12. applicationForm
     * `onClickSendApplication()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
 13. applicationList
+    * `onClickAcceptButton()`: Host accept the participant to the event. Status of participant will change from pending to confirmed.
+    * `onClickDeclineButton()`: Host decline the participant to the event. Status of participant will change from pending to decline. Event will be removed from the participant's pending event list.
 14. application
-15. applicationSuccesssful:
+15. applicationSuccesssful
     * `onClickExitButton()`: Redirect to event home page.
 16. eventHome
     * `isLoggedIn()`: Check if user is logged in.
@@ -90,7 +92,9 @@ Frontend Algorithms:
 17. joinedEventCancel
     * `onClickExitButton()`: Redirect to event home page.
 18. profileHome
+    * `isLoggedIn()`: Check if user is logged in.
     * `onClickEventIcon()`: Redirect to corresponding postDetail page.
+    * `onClickLogoutButton()`: Log user out and redirect to Login page.
 19. hostedEventCancel
     * `onClickExitButton()`: Redirect to profile home page.
 20. filter
