@@ -3,10 +3,10 @@ Rev. 1.0 2023-10-08 - initial version
 
 
 ## Project Abstract
-Foreigners living in South Korea often face difficulties in joining recreational activities due to the language barrier. It is hard for them to find other activities that use foreign language as there is limited information online, especially for self-organized recreation ones. Through the **Gather Now** app, users can create their events, varying from sports events to cultural exchange sessions, and especially specify the language that will be used during the activities. Besides, users can browse the activities hosted by other users and join the activities that they are interested in or feel comfortable with. Koreans who are familiar with or want to learn more about the specific language can also join the related activities. One thing that makes our app stand out is the Naver Map integration. Since other popular map services such as Google Maps and Apple Maps do not work well in Korea, the integration will help foreign users find the route to the hosting venue more easily.
+Foreigners living in South Korea often face difficulties in joining recreational activities due to the language barrier. It is hard for them to find other activities that use foreign language as there is limited information online, especially for self-organized recreation ones. Through the **Gather Now** app, users can create their events, varying from sports events to cultural exchange sessions, and especially specify the language that will be used during the activities. Besides, users can browse the activities hosted by other users and join the activities that they are interested in or feel comfortable with. Koreans who are familiar with or want to learn more about the specific language can also join the related activities. One thing that makes our app stand out is the Naver Map integration. Since other worldwide popular map services such as Google Maps and Apple Maps do not work well in Korea, the integration will help foreign users find the route to the hosting venue more easily.
 
 ## Customer
-1. Foreigners living in Korea who have a hard time searching for self-organized activities conducted in foreign languages 
+1. Foreigners **living in Korea** who have a hard time searching for self-organized activities conducted in foreign languages 
 2. Koreans who would like to participate in activities that use foreign languages
 
 ## Competitive Landscape 
@@ -15,7 +15,6 @@ Foreigners living in South Korea often face difficulties in joining recreational
 | English support               | x         | o                        | o        |
 | Local map service integration | x         | Depends on the host      | o        |
 | Easy to search for events     | o         | x                        | o        |
-
 
 
 ## User Stories
