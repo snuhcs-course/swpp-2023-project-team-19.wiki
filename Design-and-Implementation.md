@@ -1,3 +1,8 @@
+# Document Revision History
+| Version | Date | Description |
+| -------- | ------- | ------- |
+| Rev 1.0 | 2023-10-08 | Initial version |
+
 # System Architecture
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
 
