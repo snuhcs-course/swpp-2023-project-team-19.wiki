@@ -11,26 +11,30 @@ The frontend such as page view will be implemented using Java in Android Studio.
 
 ![SignUpPageView](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SignUpPage.png)
 
-A new user can register a new account via Sign Up page. This page includes these sections: 
+A new user can register a new account via the Sign Up page. This page includes these sections: 
 * Name
 * Email
 * Password
 * Password confirmation
 
-After user register successfully, it will navigate to the Login Page
+After the user registers successfully, it will navigate to the Login Page.
 
 ## 2. Login Page
 
 ![LogInPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_LoginPage.png)
 
-Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the main page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If user doesen't have an account yet, user can click to Sign up for redirect to Sign Up page.
+Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the search page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If the user doesn't have an account yet, the user can click to Sign up for redirect to the Sign Up page.
 
 ## 3. Search Page
 ![SearchPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SearchPage.png)
 
+After the user is logged into and redirected to the search page, the search page displays a lists of available events and summary information of the event. User can scrolls down to explore more available events. The user can also search the events based on different criteria including language, time, price, and location. When user click to the search button, it will return the list of events based on filtering parameter.
+
 
 ## 4. Event Info Page [Participants]
 ![EventInfoPageParticipants](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageParticipants.png)
+
+
 
 ## 5. Event Info Page [Organizer]
 ![EventInfoPageOrganizer](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageOrganizer.png)
