@@ -148,3 +148,14 @@ Frontend Algorithms:
 | api/cancelEventParticipants | x | x | x | Delete number of confirmed participants on organizer side |
 
 # Testing Plan 
+
+## Unit testing
+For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
+
+## Functional testing
+Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing. 
+
+## Acceptance & integration testing
+We will produce the integration testing to make sure that components of the system working well together. 
+
+
