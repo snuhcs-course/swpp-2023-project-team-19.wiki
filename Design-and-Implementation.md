@@ -148,6 +148,9 @@ Frontend Algorithms:
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
 
 ## Backend Design
+
+### Backend API 
+
 | API | GET | POST | PUT | DELETE |
 | -------- | ------- |------- |------- |------- |
 | api/signup | x | Create a new user |  x | x | 
@@ -164,6 +167,9 @@ Frontend Algorithms:
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
 | api/cancelEventParticipants | x | x | x | Delete number of confirmed participants on organizer side |
 
+### External API
+* Naver Map API [https://navermaps.github.io/maps.js.ncp/docs/index.html](https://navermaps.github.io/maps.js.ncp/docs/index.html)
+* 주소기반산업지원서비스 [https://business.juso.go.kr/addrlink/openApi/apiExprn.do](https://business.juso.go.kr/addrlink/openApi/apiExprn.do)
 
 # Testing Plan 
 
