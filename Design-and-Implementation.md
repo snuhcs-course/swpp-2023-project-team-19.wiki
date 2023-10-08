@@ -17,15 +17,17 @@ A new user can register a new account via Sign Up page. This page includes these
 * Password
 * Password confirmation
 
+After user register successfully, it will navigate to the Login Page
 
 ## 2. Login Page
 
 ![LogInPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_LoginPage.png)
 
-Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the main page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If they don't have an account yet, they can click to Sign up for redirect to Sign Up page.
+Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the main page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If user doesen't have an account yet, user can click to Sign up for redirect to Sign Up page.
 
 ## 3. Search Page
 ![SearchPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SearchPage.png)
+
 
 ## 4. Event Info Page [Participants]
 ![EventInfoPageParticipants](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageParticipants.png)
