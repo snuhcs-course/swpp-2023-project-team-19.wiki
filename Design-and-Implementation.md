@@ -120,8 +120,8 @@ Frontend Algorithms:
 | api/upcomingevents/status/:event_id | Get status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | 
 | api/eventinfo/user/:event_id | Get an event info with specified event id | x | x |
 | api/eventinfo/organizer/:event_id | Get an event info of specified event id | x | x |
+| api/eventinfo/map | Get a map for event by querying the API of external service | x | x |
 | api/createEvent | x | Create a new event |  x | x | 
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
-
 
 
