@@ -165,7 +165,7 @@ Frontend Algorithms:
 | api/eventinfo/map | Get a map for event by querying the API of external service | x | x | x |
 | api/createEvent | x | Create a new event |  x | x | x |
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
-| api/cancelEventParticipants | x | x | x | Delete number of confirmed participants on organizer side |
+| api/cancelEventParticipants | x | x | x | Remove the event outside of event list of the user (participant) |
 
 ### External API
 * Naver Map API [https://navermaps.github.io/maps.js.ncp/docs/index.html](https://navermaps.github.io/maps.js.ncp/docs/index.html)
