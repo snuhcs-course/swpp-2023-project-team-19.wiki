@@ -114,7 +114,14 @@ Frontend Algorithms:
 | api/signup | x | Create a new user |  x | x | 
 | api/signup_exists | x | Check if the user credentials exists | x | x |
 | api/signin | x | Login  | x | x | 
-| api/signout| x | Logout | x | x |
+| api/logout| x | Logout | x | x |
+| api/search/:parameter | Get a list of available events based on the user parameter | x | x | 
+| api/upcomingevents/:user_id | Get a list of upcoming events based on the user id | x | x |
+| api/upcomingevents/status/:event_id | Get status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | 
+| api/eventinfo/user/:event_id | Get an event info with specified event id | x | x |
+| api/eventinfo/organizer/:event_id | Get an event info of specified event id | x | x |
 | api/createEvent | x | Create a new event |  x | x | 
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
+
+
 
