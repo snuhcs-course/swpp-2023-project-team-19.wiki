@@ -153,6 +153,8 @@ Frontend Algorithms:
 ## Unit testing
 For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
 
+The analyze result would be achieved at least 80% for unit testing.
+
 ## Functional testing
 Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing. 
 
