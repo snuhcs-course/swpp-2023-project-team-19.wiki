@@ -167,7 +167,7 @@ Frontend Algorithms:
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
 | api/cancelEventParticipants | x | x | x | Remove the event outside of event list of the user (participant) |
 | api/approve/:event_id/:user_id | x | x | Approve registration form of participant from the organizer side | x |
-| api/reject/:event_id/:user_id | x | | x | Reject registration form of participant from the organizer side | x |
+| api/reject/:event_id/:user_id | x | x | Reject registration form of participant from the organizer side | x |
 
 
 ### External API
