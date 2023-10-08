@@ -32,13 +32,15 @@ After the user is logged into and redirected to the search page, the search page
 The user can also search the events based on different criteria. They can modify these parameter via the customize button. It will redirect to the view for changing different criteria including languages (English, Korean, etc), Time (all, morning, afternoon), Price (Only Free Events or not), Location. When user click to the Apply button, it will return the list of events based on filtering parameter.
 
 
-## 4. Event Info Page [Participants]
+## 4. Event Info Page [PARTICIPANT]
 ![EventInfoPageParticipants](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageParticipants.png)
 
+After user clicks on the event in the Search page, this event info page displays details on an event including title, date, location, number of people, language, and other descriptions of the event. The user scrolls to the bottom of the page and clicks on the Apply button for registration. Then, user need to fill in the contact details (contact, message) to organizer and click the Apply button to send their registration.
 
 
-## 5. Event Info Page [Organizer]
+## 5. Event Info Page [ORGANIZER]
 ![EventInfoPageOrganizer](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageOrganizer.png)
+
 
 
 ## 6. Events Page
