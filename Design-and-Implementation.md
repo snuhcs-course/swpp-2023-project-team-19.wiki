@@ -90,55 +90,75 @@ The user (organizer) who wants to view the events created can visit this page vi
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_components.png]]
 
 Frontend Algorithms:
+
 1. signUp
    * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the login page.
+
 2. login
    * `isLoggedIn()`: Check if user is logged in.
    * `onClickLoginButton(email: string, password; string)`: User login with email and password. If email and password do not match with any user, notify user that login is failed. If lofin is successful, redirect to home page.
    * `onClickSignUpButton()`: Redirect to sign up page.
+
 3. header
+
 4. bottom_tab
    * `onClickSearchButton()`: Redirect to home page.
    * `onClickCreateButton()`: Redirect to create event page.
    * `onClickEventButton()`: Redirect to event home page.
    * `onClickProfileButton()`: redirect to profile home page.
+
 5. searchHome
    * `onClickFilterButton()`: Open the filter tab.
    * `onClickEventIcon()`: Open the postApply page.
+
 6. eventIcon
    * `onClickEventIcon()`: Redirect to corresponding post apply page.
+
 7. eventCreate
    * `isLoggedIn()`: Check if user is logged in.
    * `onClickPostButton()`: Create post with data input by user. Notify user when required fields are empty. Confirm with user whether if they want to create the event If create is successful, show create successful message.
+
 8. eventApply
    * `onClickApplyButton()`: Redirect to postApply page which has form for creating event to let user input event details.
+
 9. eventJoined
    * `onClickCancelButton()`: Cancel application of the user. If cancellation is successful, show cancelled successful message.
+
 10. eventDetail
     * `onClickDeleteButton()`: Delete event that was created by the user. If deletion is successful, show deleted successful message.
+
 11. createSuccessful
     * `onClickExitButton()`: Redirect to profile home page.
+
 12. applicationForm
     * `onClickSendApplication()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
+
 13. applicationList
     * `onClickAcceptButton()`: Host accept the participant to the event. Status of participant will change from pending to confirmed.
     * `onClickDeclineButton()`: Host decline the participant to the event. Status of participant will change from pending to decline. Event will be removed from the participant's pending event list.
+
 14. application
+
 15. applicationSuccesssful
     * `onClickExitButton()`: Redirect to event home page.
+
 16. eventHome
     * `isLoggedIn()`: Check if user is logged in.
     * `onClickPendingButton()`: Show corresponding pending event(s).
     * `onClickConfirmedButton()`: Show corresponding confirmed event(s)
     * `onClickEventIcon()`: Redirect to corresponding joinedEvent page.
+
 17. joinedEventCancel
     * `onClickExitButton()`: Redirect to event home page.
+
 18. profileHome
     * `isLoggedIn()`: Check if user is logged in.
     * `onClickEventIcon()`: Redirect to corresponding postDetail page.
     * `onClickLogoutButton()`: Log user out and redirect to Login page.
+
 19. hostedEventCancel
     * `onClickExitButton()`: Redirect to profile home page.
+
 20. filter
     * `onClickSearchButton()`: Redirect to search home page with event result matching the filter chosen by user.
  
