@@ -109,4 +109,12 @@ Frontend Algorithms:
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
 
 ## Backend Design
+| API | GET | POST | PUT | DELETE |
+| -------- | ------- |------- |------- |------- |
+| api/signup | x | Create a new user |  x | x | 
+| api/signup_exists | x | Check if the user credentials exists | x | x |
+| api/signin | x | Login  | x | x | 
+| api/signout| x | Logout | x | x |
+| api/createEvent | x | Create a new event |  x | x | 
+| api/deleteEventOrgranzer | x | x | x | Delete specified event |
 
