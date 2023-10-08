@@ -147,6 +147,7 @@ Frontend Algorithms:
 | api/deleteEventOrgranzer | x | x | x | Delete specified event |
 | api/cancelEventParticipants | x | x | x | Delete number of confirmed participants on organizer side |
 
+
 # Testing Plan 
 
 ## Unit testing
