@@ -9,20 +9,20 @@ The frontend such as page view will be implemented using Java in Android Studio.
 
 ## 1. Sign Up Page
 
-Putting the Signup Page Image here
+![SignUpPageView](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SignUpPage.png)
 
 A new user can register a new account via Sign Up page. This page includes these sections: 
 * Name
 * Email
-* User password
+* Password
 * Password confirmation
 
 
 ## 2. Login Page
 
-**Putting the Login Page here**
+![LogInPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_LoginPage.png)
 
-Registered user can login via the Login Page by filling in the email and user password. If user fill valid email and password, it will re-direct to the main page. Otherwise, a login failure message will be displayed along with relevant notifications.
+Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the main page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If they don't have an account yet, they can click to Sign up for redirect to Sign Up page.
 
 ## 3. Gather Now Main Page
 
