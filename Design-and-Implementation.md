@@ -107,3 +107,6 @@ Frontend Algorithms:
 ### **Frontend Relations**
 
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
+
+## Backend Design
+
