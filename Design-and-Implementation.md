@@ -24,21 +24,24 @@ A new user can register a new account via Sign Up page. This page includes these
 
 Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the main page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If they don't have an account yet, they can click to Sign up for redirect to Sign Up page.
 
-## 3. Gather Now Main Page
+## 3. Search Page
+![SearchPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SearchPage.png)
+
+## 4. Event Info Page [Participants]
+![EventInfoPageParticipants](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageParticipants.png)
+
+## 5. Event Info Page [Organizer]
+![EventInfoPageOrganizer](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageOrganizer.png)
 
 
-## 4. Event Search Page
+## 6. Events Page
+![EventPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventPage.png)
 
+## 7. Event Creation Page
+![EventCreationPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventCreationPage.png)
 
-### 4.1 List of Event Page
-### 4.2 Event Details Page
-### 4.3 Event Registration Page
-
-## 5. Registered/ Upcoming Event Page
-### 5.1 List of Upcoming Event Page
-### 5.2 Event Cancellation Page
-
-## 6. User Profile Page
+## 8. Profile Page
+![ProfilePage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_ProfilePage.png)
 
 # Design Details
 ## Frontend Design
