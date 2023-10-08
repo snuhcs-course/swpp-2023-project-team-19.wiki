@@ -28,7 +28,8 @@ Registered user can access their accounts through the Login Page by entering the
 ## 3. Search Page
 ![SearchPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SearchPage.png)
 
-After the user is logged into and redirected to the search page, the search page displays a lists of available events and summary information of the event. User can scrolls down to explore more available events. The user can also search the events based on different criteria including language, time, price, and location. When user click to the search button, it will return the list of events based on filtering parameter.
+After the user is logged into and redirected to the search page, the search page displays a lists of available events and summary information of the event. User can scrolls down to explore more available events. 
+The user can also search the events based on different criteria. They can modify these parameter via the customize button. It will redirect to the view for changing different criteria including languages (English, Korean, etc), Time (all, morning, afternoon), Price (Only Free Events or not), Location. When user click to the Apply button, it will return the list of events based on filtering parameter.
 
 
 ## 4. Event Info Page [Participants]
