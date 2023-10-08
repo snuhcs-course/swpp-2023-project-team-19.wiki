@@ -26,6 +26,7 @@ After the user registers successfully, it will navigate to the Login Page.
 Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the search page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If the user doesn't have an account yet, the user can click to Sign up for redirect to the Sign Up page.
 
 ## 3. Search Page
+
 ![SearchPage](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_SearchPage.png)
 
 After the user is logged into and redirected to the search page, the search page displays a lists of available events and summary information of the event. User can scrolls down to explore more available events. 
@@ -33,14 +34,17 @@ The user can also search the events based on different criteria. They can modify
 
 
 ## 4. Event Info Page [PARTICIPANT]
+
 ![EventInfoPageParticipants](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageParticipants.png)
 
-After user clicks on the event in the Search page, this event info page displays details on an event including title, date, location, number of people, language, and other descriptions of the event. The user scrolls to the bottom of the page and clicks on the Apply button for registration. Then, user need to fill in the contact details (contact, message) to organizer and click the Apply button to send their registration.
+After user clicks on the event in the Search page, this event info page displays details on an event including title, date, location, number of people, language, and other descriptions of the event. The user scrolls to the bottom of the page and clicks on the Apply button for registration. Then, user need to fill in the contact details (contact, message) to organizer and click the Apply button to send their registration. Finally, it will shows a view to confirm that application is sent successfully.
 
 
 ## 5. Event Info Page [ORGANIZER]
+
 ![EventInfoPageOrganizer](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/View_EventInfoPageOrganizer.png)
 
+This page displays a list of events created by this user. By clicking into each event, it displays the details of the event including title, date, location, number of people, language, and other descriptions. The user can scroll down to check these information and approve the approve the application from who has registered the event. In addition, the user can click to the Delete button at the bottom if they want to delete the event. Then, it will re-direct to the view for asking their confirmation if they want to delete the event. Finally, it will shows a view to confirm that event is deleted successfully.
 
 
 ## 6. Events Page
