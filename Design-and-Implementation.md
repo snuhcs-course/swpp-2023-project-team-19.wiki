@@ -77,7 +77,7 @@ The user (organizer) who wants to view the events created can visit this page vi
 ![DBModel](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/DB_Diagram.png)
 
 | Model | Description |
-| -------- | ------- | 
+| ------- | ------- | 
 | user | Store the user information |
 | event | Store the event information |
 | userEventHistory | Store the user's registered events and current status |
