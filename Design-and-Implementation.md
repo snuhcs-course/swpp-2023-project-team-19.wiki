@@ -75,7 +75,7 @@ The user (organizer) who wants to view the events created can visit this page vi
 | -------- | ------- | 
 | user | Store the user information |
 | event | Store the event information |
-| userEventHistory | Store user's registered events and current status |
+| userEventHistory | Store the user's registered events and current status |
 | userHostAppRequest | Store the registration form for each event |
 
 ## Frontend Design
