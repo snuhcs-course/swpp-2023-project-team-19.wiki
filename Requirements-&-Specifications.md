@@ -200,6 +200,6 @@ Foreigners living in South Korea often face difficulties in joining recreational
 
 ## User Interface Requirements
 
-
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/User_Interface.png]]
 
 
