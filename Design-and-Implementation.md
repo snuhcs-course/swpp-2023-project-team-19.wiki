@@ -2,6 +2,7 @@
 | Version | Date | Description |
 | -------- | ------- | ------- |
 | Rev 1.0 | 2023-10-08 | Initial version |
+| Rev 2.0 | 2023-10-22 | Updated view for login, signup and event creation page. Updated frontend class diagram. |
 
 # System Architecture
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
@@ -22,7 +23,7 @@ A new user can register a new account via the Sign Up page. This page includes t
 * Password
 * Password confirmation
 
-After the user registers successfully, it will navigate to the Login Page.
+After the user registers successfully, it will navigate to the search Page.
 
 ## 2. Login Page
 
@@ -92,7 +93,7 @@ The user (organizer) who wants to view the events created can visit this page vi
 Frontend Algorithms:
 
 1. signUp
-   * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the login page.
+   * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the search home page.
 
 2. login
    * `isLoggedIn()`: Check if user is logged in.
