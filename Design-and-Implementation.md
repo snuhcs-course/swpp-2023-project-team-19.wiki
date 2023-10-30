@@ -183,8 +183,6 @@ Frontend Algorithms:
 | api/events/by_user/:user_id/ | Retrieve a list of events based on the user_id which is used at Profile page | x | x | x |
 | api/events/by_organizer/<int:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | x |
 | api/search/:parameter | Retrieve a list of available events based on the user parameter | x | x | x |
-
-| API | GET | POST | PUT | DELETE |
 | -------- | ------- |------- |------- |------- |
 | api/upcomingevents/:user_id | Retrieve a list of upcoming events based on the user id | x | x | x |
 | api/upcomingevents/status/:event_id | Retrieve status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
