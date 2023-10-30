@@ -3,6 +3,7 @@
 | -------- | ------- | ------- |
 | Rev 1.0 | 2023-10-08 | Initial version |
 | Rev 2.0 | 2023-10-22 | Updated view for login, signup and event creation page. Updated frontend class diagram. |
+| Rev 3.0 | 2023-10-30 | Updated the DB diagram, backend API |
 
 # System Architecture
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
@@ -175,18 +176,19 @@ Frontend Algorithms:
 | API | GET | POST | PUT | DELETE |
 | -------- | ------- |------- |------- |------- |
 | api/signup | x | Create a new user |  x | x | 
-| api/signup_exists | x | Check if the user credentials exists | x | x |
-| api/signin | x | Login  | x | x | 
+| api/login | x | Login  | x | x | 
 | api/logout| x | Logout | x | x |
+| api/userinfo/:user_id| Get user info based on the user id | x | x | x |
+| api/events/ | Get a list of events | Add a new event into the event lists which is used at Create Event page | x | x | 
+| api/events/by_user/:user_id/ | Get a list of events based on the user_id which is used at Profile page | x | x | x |
+| api/events/by_organizer/<int:user_id/ | Get a list of events based on the user_id which is used at myEvent page | x | x | x |
 | api/search/:parameter | Get a list of available events based on the user parameter | x | x | x |
 | api/upcomingevents/:user_id | Get a list of upcoming events based on the user id | x | x | x |
 | api/upcomingevents/status/:event_id | Get status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
-| api/eventinfo/user/:event_id | Get an event info with specified event id | x | x | x |
-| api/eventinfo/organizer/:event_id | Get an event info of specified event id | x | x | x |
 | api/eventinfo/map | Get a map for event by querying the API of external service | x | x | x |
-| api/createEvent | x | Create a new event |  x | x | x |
-| api/deleteEventOrgranzer | x | x | x | Delete specified event |
-| api/cancelEventParticipants | x | x | x | Remove the event outside of event list of the user (participant) |
+| api/createevent | x | Create a new event |  x | x | x |
+| api/deleteevent | x | x | x | Delete specified event based on the organizer request |
+| api/cancelpartipation | x | x | x | Remove the event outside of event list of the user (participant) |
 | api/approve/:event_id/:user_id | x | x | Approve registration form of participant from the organizer side | x |
 | api/reject/:event_id/:user_id | x | x | Reject registration form of participant from the organizer side | x |
 
