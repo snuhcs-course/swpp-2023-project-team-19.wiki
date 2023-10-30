@@ -79,10 +79,10 @@ The user (organizer) who wants to view the events created can visit this page vi
 
 | Model | Description |
 | ------- | ------- | 
-| user | Store the user information |
-| event | Store the event information |
-| userEventHistory | Store the user's registered events and current status |
-| userHostAppRequest | Store the registration form for each event |
+| User | Store the user information |
+| Event | Store the event information |
+| UserEventHistory | Store the user's registered events and current status |
+| UserHostEventStatus | Store the registration form for each event that sending to event host (event organizer) |
 
 ## Frontend Design
 
