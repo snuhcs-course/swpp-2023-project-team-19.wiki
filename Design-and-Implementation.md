@@ -175,22 +175,21 @@ Frontend Algorithms:
 
 | API | GET | POST | PUT | DELETE |
 | -------- | ------- |------- |------- |------- |
-| api/signup | x | Create a new user |  x | x | 
-| api/login | x | Login  | x | x | 
-| api/logout| x | Logout | x | x |
-| api/userinfo/:user_id| Get user info based on the user id | x | x | x |
-| api/events/ | Get a list of events | Add a new event into the event lists which is used at Create Event page | x | x | 
-| api/events/by_user/:user_id/ | Get a list of events based on the user_id which is used at Profile page | x | x | x |
-| api/events/by_organizer/<int:user_id/ | Get a list of events based on the user_id which is used at myEvent page | x | x | x |
-| api/search/:parameter | Get a list of available events based on the user parameter | x | x | x |
-| api/upcomingevents/:user_id | Get a list of upcoming events based on the user id | x | x | x |
-| api/upcomingevents/status/:event_id | Get status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
-| api/eventinfo/map | Get a map for event by querying the API of external service | x | x | x |
-| api/createevent | x | Create a new event |  x | x | x |
-| api/deleteevent | x | x | x | Delete specified event based on the organizer request |
-| api/cancelpartipation | x | x | x | Remove the event outside of event list of the user (participant) |
-| api/approve/:event_id/:user_id | x | x | Approve registration form of participant from the organizer side | x |
-| api/reject/:event_id/:user_id | x | x | Reject registration form of participant from the organizer side | x |
+| api/signup | x | Create a new user account |  x | x | 
+| api/login | x | Authenticate and log in a user  | x | x | 
+| api/logout| x | Log out the currently authenticated user | x | x |
+| api/userinfo/:user_id| Get user information based on the provided user_id | x | x | x |
+| api/events/ | Retrieve a list of events | Add a new event into the event lists which is used at Create Event page | x | x | 
+| api/events/by_user/:user_id/ | Retrieve a list of events based on the user_id which is used at Profile page | x | x | x |
+| api/events/by_organizer/<int:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | x |
+| api/search/:parameter | Retrieve a list of available events based on the user parameter | x | x | x |
+| api/upcomingevents/:user_id | Retrieve a list of upcoming events based on the user id | x | x | x |
+| api/upcomingevents/status/:event_id | Retrieve status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
+| api/eventinfo/map | Retrieve a map for an event by querying an external service | x | x | x |
+| api/deleteevent | x | x | x | Delete a specified event based on the organizer's request |
+| api/cancelpartipation | x | x | x | Remove an event from a user's event list (participant) |
+| api/approve/:event_id/:user_id | x | x | Approve a participant's registration from the organizer's side | x |
+| api/reject/:event_id/:user_id | x | x | Reject a participant's registration form from the organizer's side | x |
 
 
 ### External API
