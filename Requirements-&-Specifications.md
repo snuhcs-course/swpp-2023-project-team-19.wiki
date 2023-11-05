@@ -253,7 +253,7 @@ Goal: User wishes to create an event using GatherNow app
 
 
 ## User Interface Requirements
-### SignUp Page
+### Sign-up Page
 A new user can register a new account via the Sign Up page. This page includes these sections:
 * Name
 * Email
@@ -264,7 +264,7 @@ After the user registers successfully, it will navigate to the search Page.
 
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/RegisterFlow.png]]
 
-### Login Page
+### Log-in Page
 
 Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the search page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If the user doesn't have an account yet, the user can click to Sign up for redirect to the Sign Up page.
 
