@@ -17,6 +17,58 @@ Foreigners living in South Korea often face difficulties in joining recreational
 | Easy to search for events     | o         | x                        | o        |
 
 
+## User cases
+
+Goal: User wishes to join an event using GatherNow app
+
+| Goal | User wishes to join an event using GatherNow app |  |
+|----------|----------|----------|
+| Precondition    | User is at the login screen   | |
+| Success end     | User joins an event           | | 
+| Failure end     | User fails to join an event   | |
+| Trigger         | User opens the GatherNow app  | |
+| Main Success Scenario | 1. User clicks on 'Sign Up' button. | | 
+| | 2. 	User enters name, email, password, and password confirm. | |
+| | 3. 	User clicks on ‘Sign Up’ button. | |
+| | 4. System verifies the user info and logs user in. | |
+| | 5. System displays the ‘Home’ page. | |
+| | 6. 	User clicks an event shown on the ‘Home’ page. | |
+| | 7. 	System displays the ‘Event Info’ page. | |
+| | 8. 	User scrolls down and clicks on ‘Apply’ button. | |
+| | 9. 	User enters name and contact details as prompted. | |
+| | 10.  User clicks on ‘Apply’ button. | | 
+| | 11.  System displays ‘Application sent’ message. | | 
+| | 12.  System is redirected to ‘Events’ page. | |
+| Extensions (error scenarios) | 4a. The email has already existed. |  4a.1 System returns an error message. |
+| | | 4a.2 User uses another email to sign up again. |
+| | 4b. Password and password confirm fields do not match. | 4b.1 System returns an error message. |
+| | | 4b.2 User enters password and password confirm again. |
+| | 4c. User does not fill in all fields. | 4c.1 System returns an error message.  |
+| | | 4c.2 User fills in all fields as required. |
+| | 6a. There is no available event at the moment. | 6a.1 System displays ‘No event available’ message.|
+| | | 6a.2 User clicks on ‘+’ button to create new event. |
+| | 9a. User does not fill in all fields. | 9a.1 System returns an error message.|
+| | | 9a.2 User fills in all fields as required. |
+| Variations (alternative scenarios) | 6. User navigates to ‘Search’ page and clicks event found based on the keywords entered. |
+
+Goal: User wishes to create an event using GatherNow app
+
+| Goal | User wishes to create an event using GatherNow app |  |
+|----------|----------|----------|
+| Primary actor    | Logged-in user   | |
+| Precondition    | User is at the Main page           | | 
+| Success end     | User creates an event   | |
+| Failure end         | User fails to create an event  | |
+| Trigger | User clicks on the ‘+’ button |
+| Main Success Scenario | 1. 	System displays a form for creating a new event. | | 
+| | 2. 	User enters title of events, date, location, details, etc. | |
+| | 3. 	User clicks on ‘Create’ button. | |
+| | 4. 	System verifies the event info. | |
+| | 5. System displays the event on ‘Profile’ page. | |
+| Extensions (error scenarios) | 2a. User does not fill in all fields. |  2a.1 System returns an error message. |
+| | | 2a.2 User fills in all fields as required. |
+| Variations (alternative scenarios) | | |
+
 ## User Stories
 ### Sign-up page
 > As a new user of the app, I want to register a new account so that I can explore all events and create new ones.
