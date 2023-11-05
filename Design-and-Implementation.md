@@ -25,11 +25,12 @@ The user interface components, like the page views, will be created using Java w
 | Application | This table is designed to store the registration of user for each event and establishes a relationship with both the Users and Events tables for managing each registration to a specific user and event |
 
 ## 2.2 Frontend Design
-### **Frontend Components**
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_components.png]]
+### **Frontend Relations**
 
-Frontend Algorithms:
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
+
+### Frontend Algorithms:
 
 1. signUp
    * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the search home page.
@@ -101,29 +102,10 @@ Frontend Algorithms:
 
 20. filter
     * `onClickSearchButton()`: Redirect to search home page with event result matching the filter chosen by user.
- 
-
-### **Frontend Relations**
-
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
 
 ## 2.3 Backend
 
-# 3. Implementation Details
-## 3.1 External API
-
-# 4. Testing Plan
-
-# Design Details
-
-## DB Model
-
-
-
-
-## Backend
-
-### Backend API 
+### Backend Function & API Endpoint URL
 
 | API | GET | POST | PUT | DELETE |
 | -------- | ------- |------- |------- |------- |
@@ -135,7 +117,6 @@ Frontend Algorithms:
 | api/events/by_user/:user_id/ | Retrieve a list of events based on the user_id which is used at Profile page | x | x | x |
 | api/events/by_organizer/<int:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | x |
 | api/search/:parameter | Retrieve a list of available events based on the user parameter | x | x | x |
-| -------- | ------- |------- |------- |------- |
 | api/upcomingevents/:user_id | Retrieve a list of upcoming events based on the user id | x | x | x |
 | api/upcomingevents/status/:event_id | Retrieve status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
 | api/eventinfo/map | Retrieve a map for an event by querying an external service | x | x | x |
@@ -143,6 +124,15 @@ Frontend Algorithms:
 | api/cancelpartipation | x | x | x | Remove an event from a user's event list (participant) |
 | api/approve/:event_id/:user_id | x | x | Approve a participant's registration from the organizer's side | x |
 | api/reject/:event_id/:user_id | x | x | Reject a participant's registration form from the organizer's side | x |
+
+# 3. Implementation Details
+## 3.1 External API
+
+# 4. Testing Plan
+
+# Design Details
+
+## DB Model
 
 
 ### External API
