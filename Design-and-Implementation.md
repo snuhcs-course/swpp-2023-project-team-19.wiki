@@ -160,7 +160,7 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report -m
 ```
-When writing the unit test, we should coverage the test at least 90% for each .py file. Until now, the users and events are already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
+When writing the unit test, we should coverage the test at least 90%. Until now, the users and events are already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
 
 
 ### Functional testing
