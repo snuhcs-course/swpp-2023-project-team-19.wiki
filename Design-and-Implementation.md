@@ -10,33 +10,20 @@
 
 The provided diagram illustrates the system architecture for the application "Gather Now."
 
-The user interface components, like the page views, will be created using Java within Android Studio. The backend infrastructure, including the backend server, is deployed on Azure at http://20.2.88.70. For data storage, the system relies on MySQL, with the database deployed on Azure Database for MySQL - Flexible Server at https://dbgathernow.mysql.database.azure.com/. Additionally, external services, such as Naver Map and Korea Address Search, will be integrated to offer location-based services to users.
+The user interface components, like the page views, will be created using Java within Android Studio. The backend infrastructure, including the backend server, is deployed on Azure server. For data storage, the system relies on MySQL, with the database deployed on Azure Database for MySQL - Flexible Server at https://dbgathernow.mysql.database.azure.com/. Additionally, external services, such as Naver Map and Korea Address Search, will be integrated to offer location-based services to users.
 
 # 2. Class Diagrams and Data Models
-## 2.1 Data Base Models
-## 2.2 Frontend Design
-## 2.3 Backend
-
-# 3. Implementation Details
-## 3.1 External API
-
-# 4. Testing Plan
-
-# Design Details
-
-## DB Model
+## 2.1 Database Models
 
 ![DBModel](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/DB_Diagram.png)
 
 | Model | Description |
 | ------- | ------- | 
-| User | Store the user information |
-| Event | Store the event information |
-| UserEventHistory | Store the user's registered events and current status |
-| UserHostEventStatus | Store the registration form for each event that sending to event host (event organizer) |
+| User | This table is designed to store the information of users |
+| Event | This table is designed to store the detailed information of events |
+| Application | This table is designed to store the registration of user for each event and establishes a relationship with both the Users and Events tables for managing each registration to a specific user and event |
 
-## Frontend Design
-
+## 2.2 Frontend Design
 ### **Frontend Components**
 
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_components.png]]
@@ -118,6 +105,20 @@ Frontend Algorithms:
 ### **Frontend Relations**
 
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
+
+## 2.3 Backend
+
+# 3. Implementation Details
+## 3.1 External API
+
+# 4. Testing Plan
+
+# Design Details
+
+## DB Model
+
+
+
 
 ## Backend
 
