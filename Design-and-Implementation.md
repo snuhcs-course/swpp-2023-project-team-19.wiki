@@ -115,19 +115,19 @@ The user interface components, like the page views, will be created using Java w
 | -------- | ------- |------- |------- |------- |
 | api/signup | x | Create a new user account |  x | x | 
 | api/login | x | Authenticate and log in a user  | x | x | 
-| api/logout| x | Log out the currently authenticated user | x | x |
-| api/userinfo/:user_id| Get user information based on the provided user_id | x | x | x |
+| api/userinfo/:user_id | Get user information based on the provided user_id | x | x | x |
+| api/useravatar/:user_id | Get user avatar source | x | x | x | 
 | api/events/ | Retrieve a list of events | Add a new event into the event lists which is used at Create Event page | x | x | 
 | api/events/by_user/:user_id/ | Retrieve a list of events based on the user_id which is used at Profile page | x | x | x |
-| api/events/by_organizer/<int:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | x |
+| api/events/one/:pk | Get list of event | x | Update event information | Delete an event |
+| api/events/by_id/:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | Delete an event by id |
+| api/application/ | Retrieve a list of all applications | User can create a new application | x | x |
+| api/application/one/:pk | Retrieve an application detail | x | Update an application detail | Delete an application detail |
+| api/application/by_event/:event_id | Retrieve list of applications by user_id (applicant) | x | x | Delete applications by event id
+| api/application/check/:user_id/:event_id | Check whether user has applied for this event or not | x | x | Delete application |
+| api/application/accept/:application_id | x | Update request status in application | x | x | x |
 | api/search/:parameter | Retrieve a list of available events based on the user parameter | x | x | x |
-| api/upcomingevents/:user_id | Retrieve a list of upcoming events based on the user id | x | x | x |
-| api/upcomingevents/status/:event_id | Retrieve status of an upcoming event info with specified event id (pending events/ confirmed events) | x | x | x |
 | api/eventinfo/map | Retrieve a map for an event by querying an external service | x | x | x |
-| api/deleteevent | x | x | x | Delete a specified event based on the organizer's request |
-| api/cancelpartipation | x | x | x | Remove an event from a user's event list (participant) |
-| api/approve/:event_id/:user_id | x | x | Approve a participant's registration from the organizer's side | x |
-| api/reject/:event_id/:user_id | x | x | Reject a participant's registration form from the organizer's side | x |
 
 # 3. Implementation Details
 ## 3.1 External API
