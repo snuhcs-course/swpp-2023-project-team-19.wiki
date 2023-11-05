@@ -138,11 +138,32 @@ The user interface components, like the page views, will be created using Java w
 
 ## Unit testing
 For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
+The analyze result would be achieved at least 90% for unit testing.
 
-The analyze result would be achieved at least 80% for unit testing.
+### Frontend Testing
+This project has configured the setting for unit testing for implementing unit testing on frontend side. We configured mockito and espresso for project.
+
+
+
+### Backend Testing
+Currently, the test for each app is written in `tests.py` in each app directory. Thus, we have
+- `backend/users/tests.py` This is the test for user app
+- `backend/events/tests.py` This is the test for event app
+
+To run the test, you can use the following command:
+```
+coverage run manage.py test users events
+```
+
+To check the coverage of the test, you can use the following command:
+```
+coverage report -m
+```
+When writing the unit test, we should coverage the test at least 90% for each .py file.
+
 
 ## Functional testing
-Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing. 
+Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing via Postman.
 
 ## Acceptance & integration testing
 We will produce the integration testing to make sure that components of the system working well together. 
