@@ -136,7 +136,7 @@ The user interface components, like the page views, will be created using Java w
 
 # 4. Testing Plan
 
-## Unit testing
+### Unit testing
 For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
 The analyze result would be achieved at least 90% for unit testing.
 
