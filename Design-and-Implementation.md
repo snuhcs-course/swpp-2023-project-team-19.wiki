@@ -32,75 +32,79 @@ The user interface components, like the page views, will be created using Java w
 
 ### Frontend Algorithms:
 
-1. signUp
-   * `onClickSignupButton(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the search home page.
+1. SignUpActivity
+   - `onSignUp(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the search home page.
+   - `onUploadProfilePicture()`: User select their own avatar for uploading image
 
-2. login
-   * `isLoggedIn()`: Check if user is logged in.
-   * `onClickLoginButton(email: string, password; string)`: User login with email and password. If email and password do not match with any user, notify user that login is failed. If lofin is successful, redirect to home page.
-   * `onClickSignUpButton()`: Redirect to sign up page.
 
-3. header
+2. LoginActivity
+   - `isLoggedIn()`: Check if user is logged in.
+   - `onClickLoginButton(email: string, password; string)`: User login with email and password. If email and password do not match with any user, notify user that login is failed. If lofin is successful, redirect to home page.
+   - `onClickSignUpButton()`: Redirect to sign up page.
 
-4. bottom_tab
-   * `onClickSearchButton()`: Redirect to home page.
-   * `onClickCreateButton()`: Redirect to create event page.
-   * `onClickEventButton()`: Redirect to event home page.
-   * `onClickProfileButton()`: redirect to profile home page.
+3. Header
 
-5. searchHome
-   * `onClickFilterButton()`: Open the filter tab.
-   * `onClickEventIcon()`: Open the postApply page.
+4. FragHome
+   - `onNavigationItemSelected(): Redirect to eventSearch/ eventCreatActivity/ eventHome/ profileHome
 
-6. eventIcon
-   * `onClickEventIcon()`: Redirect to corresponding post apply page.
+5. EventSearch
+   - `onClickFilterButton()`: Open the filter tab.
+   - `onClickEventIcon()`: Open the postApply page.
 
-7. eventCreate
-   * `isLoggedIn()`: Check if user is logged in.
-   * `onClickPostButton()`: Create post with data input by user. Notify user when required fields are empty. Confirm with user whether if they want to create the event If create is successful, show create successful message.
+6. EventCardView
+   - `onClickEventIcon()`: Redirect to corresponding post apply page.
 
-8. eventApply
-   * `onClickApplyButton()`: Redirect to postApply page which has form for creating event to let user input event details.
+7. EventCreateActivity
+   - `isLoggedIn()`: Check if user is logged in.
+   - `onClickCreateButton()`: Create post with data input by user. Notify user when required fields are empty. Confirm with user whether if they want to create the event If create is successful, show create successful message.
+   - `onClickUploadImgButton()`: User can select their own event image from their device.
 
-9. eventJoined
+
+8. EventInfo
+   - `onRegisterEvent()`: Redirect to the Application Form.
+   - `onViewApplicants()`: View the number of users that registered this event. 
+   - `onDeleteEvent()`: Delete event from the database. 
+  
+
+9. EventJoined
    * `onClickCancelButton()`: Cancel application of the user. If cancellation is successful, show cancelled successful message.
 
-10. eventDetail
+10. EventDetail
     * `onClickDeleteButton()`: Delete event that was created by the user. If deletion is successful, show deleted successful message.
 
-11. createSuccessful
+11. CreateSuccessful
     * `onClickExitButton()`: Redirect to profile home page.
 
-12. applicationForm
-    * `onClickSendApplication()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
+12. ApplicationForm
+    * `onSendApplicationEvent()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
 
-13. applicationList
+13. ApplicationList
     * `onClickAcceptButton()`: Host accept the participant to the event. Status of participant will change from pending to confirmed.
     * `onClickDeclineButton()`: Host decline the participant to the event. Status of participant will change from pending to decline. Event will be removed from the participant's pending event list.
 
-14. application
+14. Application
 
-15. applicationSuccesssful
+15. ApplicationSuccessful
     * `onClickExitButton()`: Redirect to event home page.
 
-16. eventHome
+16. EventHome
     * `isLoggedIn()`: Check if user is logged in.
     * `onClickPendingButton()`: Show corresponding pending event(s).
     * `onClickConfirmedButton()`: Show corresponding confirmed event(s)
     * `onClickEventIcon()`: Redirect to corresponding joinedEvent page.
 
-17. joinedEventCancel
+17. JoinedEventCancel
     * `onClickExitButton()`: Redirect to event home page.
 
-18. profileHome
+18. ProfileHome
     * `isLoggedIn()`: Check if user is logged in.
     * `onClickEventIcon()`: Redirect to corresponding postDetail page.
     * `onClickLogoutButton()`: Log user out and redirect to Login page.
 
-19. hostedEventCancel
+19. HostedEventDelete
     * `onClickExitButton()`: Redirect to profile home page.
 
-20. filter
+20. Filter
     * `onClickSearchButton()`: Redirect to search home page with event result matching the filter chosen by user.
 
 ## 2.3 Backend
