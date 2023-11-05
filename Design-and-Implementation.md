@@ -1,4 +1,5 @@
 ## Document Revision History
+
 | Version | Date | Description |
 | -------- | ------- | ------- |
 | [Rev 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/670574620e7f575828957e4bea778c2d5ab2c8b8) | 2023-10-08 | Initial version |
