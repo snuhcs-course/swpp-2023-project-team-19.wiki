@@ -1,7 +1,7 @@
 ## Document Revision History
 | Version | Date | Description |
 | -------- | ------- | ------- |
-| Rev. 1.0 | 2023-10-08 | initial version |
+| [Rev. 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Requirements-&-Specifications/07007d6f9c440103228ef45383898e029f7619d1) | 2023-10-08 | initial version |
 | Rev. 2.0 | 2023-11-05 | Iteration 3: Re-structure the documentation, update new UI, add use cases |
 
 ## Project Abstract
