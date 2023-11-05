@@ -3,14 +3,14 @@
 | -------- | ------- | ------- |
 | [Rev 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/670574620e7f575828957e4bea778c2d5ab2c8b8) | 2023-10-08 | Initial version |
 | [Rev 2.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/fdad7bd7ba25e668c7591f5b4900a5afc10c4e5d) | 2023-10-22 | Updated view for login, signup and event creation page. Updated frontend class diagram. |
-| Rev 3.0 | 2023-10-30 | Updated the DB diagram, backend API |
+| Rev 3.0 | 2023-10-30 | Updated system architecture, updated the DB diagram, backend API |
 
 # System Architecture
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
 
-The diagram above shows the system architecture of the app "Gather Now". 
+The provided diagram illustrates the system architecture for the application "Gather Now."
 
-The frontend such as page view will be implemented using Java in Android Studio. The backend will be built using Django and using MySQL as the model. Other external services such as Naver Map and Korea Address Search will be used to provide users with location service. 
+The user interface components, like the page views, will be created using Java within Android Studio. The backend infrastructure, including the backend server, is deployed on Azure at http://20.2.88.70:8000/. For data storage, the system relies on MySQL, with the database deployed on Azure Database for MySQL - Flexible Server at https://dbgathernow.mysql.database.azure.com/. Additionally, external services, such as Naver Map and Korea Address Search, will be integrated to offer location-based services to users.
 
 # View 
 
