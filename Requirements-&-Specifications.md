@@ -21,7 +21,7 @@ Foreigners living in South Korea often face difficulties in joining recreational
 
 ## User Cases
 
-Goal: User wishes to join an event using GatherNow app
+### Goal: User wishes to join an event using GatherNow app
 
 | Goal | User wishes to join an event using GatherNow app |  |
 |----------|----------|----------|
@@ -53,7 +53,7 @@ Goal: User wishes to join an event using GatherNow app
 | | | 9a.2 User fills in all fields as required. |
 | Variations (alternative scenarios) | 6. User navigates to ‘Search’ page and clicks event found based on the keywords entered. |
 
-Goal: User wishes to create an event using GatherNow app
+### Goal: User wishes to create an event using GatherNow app
 
 | Goal | User wishes to create an event using GatherNow app |  |
 |----------|----------|----------|
