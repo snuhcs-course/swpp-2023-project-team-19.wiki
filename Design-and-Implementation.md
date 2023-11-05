@@ -162,8 +162,8 @@ coverage report -m
 When writing the unit test, we should coverage the test at least 90% for each .py file.
 
 
-## Functional testing
+### Functional testing
 Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing via Postman.
 
-## Acceptance & integration testing
+### Acceptance & integration testing
 We will produce the integration testing to make sure that components of the system working well together. 
