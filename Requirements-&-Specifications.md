@@ -2,7 +2,8 @@
 | Version | Date | Description |
 | -------- | ------- | ------- |
 | [Rev. 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Requirements-&-Specifications/07007d6f9c440103228ef45383898e029f7619d1) | 2023-10-08 | initial version |
-| Rev. 2.0 | 2023-11-05 | Iteration 3: Re-structure the documentation, update new UI, add use cases |
+| Rev. 2.0 | 2023-11-05 | Iteration 3: Re-structure the documentation, update new UI & move view description from design and implementation to 
+requirements & specifications, add use cases, add a new non-functional requirements |
 
 ## Project Abstract
 Foreigners living in South Korea often face difficulties in joining recreational activities due to the language barrier. It is hard for them to find other activities that use foreign language as there is limited information online, especially for self-organized recreation ones. Through the **Gather Now** app, users can create their events, varying from sports events to cultural exchange sessions, and especially specify the language that will be used during the activities. Besides, users can browse the activities hosted by other users and join the activities that they are interested in or feel comfortable with. Koreans who are familiar with or want to learn more about the specific language can also join the related activities. One thing that makes our app stand out is the Naver Map integration. Since other worldwide popular map services such as Google Maps and Apple Maps do not work well in Korea, the integration will help foreign users find the route to the hosting venue more easily.
@@ -250,7 +251,10 @@ Goal: User wishes to create an event using GatherNow app
 * Acceptance test:
   1. Given the user wants to see events created by oneself when the user opens the "Profile" page, the user can see an overview of all events that are created by the user.
 
-
+## Non-functional requirements
+* **Scalability**: At any time, 100 users can be logged in. 100 events can be created and joined. 
+* **Security**: Customer data will be encrypted when stored and will not be accessible to third parties without customers consent. 
+* **Response Time**: Various actions such as creating, joining, and loading an event should be happened no more than 10 seconds.
 
 ## User Interface Requirements
 ### Sign-up Page
