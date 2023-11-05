@@ -17,7 +17,7 @@ Foreigners living in South Korea often face difficulties in joining recreational
 | Easy to search for events     | o         | x                        | o        |
 
 
-## User cases
+## User Cases
 
 Goal: User wishes to join an event using GatherNow app
 
