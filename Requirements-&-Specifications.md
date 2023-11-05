@@ -254,23 +254,48 @@ Goal: User wishes to create an event using GatherNow app
 
 ## User Interface Requirements
 ### SignUp Page
+A new user can register a new account via the Sign Up page. This page includes these sections:
+* Name
+* Email
+* Password
+* Password confirmation
+* Uploading their own avatar
+After the user registers successfully, it will navigate to the search Page.
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/RegisterFlow.png]]
 
 ### Login Page
+
+Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the search page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If the user doesn't have an account yet, the user can click to Sign up for redirect to the Sign Up page.
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/LoginFlow.png]]
 
 ### Search Page
+
+After the user is logged into and redirected to the search page, the search page displays a lists of available events and summary information of the event. User can scrolls down to explore more available events. The user can also search the events based on different criteria. They can modify these parameter via the customize button. It will redirect to the view for changing different criteria including languages (English, Korean, etc), Time (all, morning, afternoon), Price (Only Free Events or not), Location. When user click to the Apply button, it will return the list of events based on filtering parameter.
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/HomeScreen.png]]
 
 ### Event Info Page (Participant & Organizer)
+
+After user clicks on the event in the Search page, this event info page displays details on an event including title, date, location, number of people, language, and other descriptions of the event. The user scrolls to the bottom of the page and clicks on the Apply button for registration. Then, user need to fill in the contact details (contact, message) to organizer and click the Apply button to send their registration. Finally, it will shows a view to confirm that application is sent successfully. By clicking into each event, it displays the details of the event including title, date, location, number of people, language, and other descriptions. The user can scroll down to check these information and approve the approve the application from who has registered the event. In addition, the user can click to the Delete button at the bottom if they want to delete the event. Then, it will re-direct to the view for asking their confirmation if they want to delete the event. Finally, it will shows a view to confirm that event is deleted successfully.
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventView.png]]
 
 ### Event Page 
+
+This page displays a list of upcoming events that are registered by user. The user navigates to the Event page after applying for an event. The user can see the list of upcoming events in two types including Pending events (still need approve from the organizer) and Confirmed events (already approved from the organizer).
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventsHome.png]]
 
 ### Event Creation Page 
+
+The user can visit this page via the '+' button at the bottom or redirect from the profile page when the user doesn't organize any event. This page displays a form for creating a new event. They can select some of beautiful icons for event and fill in the event name, event number, date, time, duration, language, price, location and description. Then, they click on 'create' for creating the event and it will show a confirmation view of creating event. Finally, it will shows a view to confirm that event is created successfully.
+
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/CreateEventFlow.png]]
 
 ### Profile Page
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Profile.png]]
 
+The user (organizer) who wants to view the events created can visit this page via the profile button at the bottom of the app. This page displays a list of events created by this user with some information including event name, languages, time, number of people, and location. When the user wants to view more detailed information, it will re-direct to the event info page (organizer) for viewing these information for each event.
+
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Profile.png]]
