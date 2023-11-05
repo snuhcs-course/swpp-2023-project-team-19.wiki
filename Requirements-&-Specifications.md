@@ -251,7 +251,24 @@ Goal: User wishes to create an event using GatherNow app
 
 
 ## User Interface Requirements
+### SignUp Page
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/RegisterFlow.png]]
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/User_Interface.png]]
+### Login Page
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/LoginFlow.png]]
 
+### Search Page
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/HomeScreen.png]]
+
+### Event Info Page (Participant & Organizer)
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventView.png]]
+
+### Event Page 
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventsHome.png]]
+
+### Event Creation Page 
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/CreateEventFlow.png]]
+
+### Profile Page
+[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Profile.png]]
 
