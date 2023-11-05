@@ -131,19 +131,10 @@ The user interface components, like the page views, will be created using Java w
 
 # 3. Implementation Details
 ## 3.1 External API
+- Naver Map API [https://navermaps.github.io/maps.js.ncp/docs/index.html](https://navermaps.github.io/maps.js.ncp/docs/index.html)
+- 주소기반산업지원서비스 [https://business.juso.go.kr/addrlink/openApi/apiExprn.do](https://business.juso.go.kr/addrlink/openApi/apiExprn.do)
 
 # 4. Testing Plan
-
-# Design Details
-
-## DB Model
-
-
-### External API
-* Naver Map API [https://navermaps.github.io/maps.js.ncp/docs/index.html](https://navermaps.github.io/maps.js.ncp/docs/index.html)
-* 주소기반산업지원서비스 [https://business.juso.go.kr/addrlink/openApi/apiExprn.do](https://business.juso.go.kr/addrlink/openApi/apiExprn.do)
-
-# Testing Plan 
 
 ## Unit testing
 For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
@@ -155,5 +146,3 @@ Each API will be tested independently for make sure it processing well. We will 
 
 ## Acceptance & integration testing
 We will produce the integration testing to make sure that components of the system working well together. 
-
-
