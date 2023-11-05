@@ -149,6 +149,7 @@ This project has configured the setting for unit testing for implementing unit t
 Currently, the test for each app is written in `tests.py` in each app directory. Thus, we have
 - `backend/users/tests.py` This is the test for user app
 - `backend/events/tests.py` This is the test for event app
+- `backend/applications/test.py` This is the test for event applications
 
 To run the test, you can use the following command:
 ```
@@ -159,7 +160,7 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report -m
 ```
-When writing the unit test, we should coverage the test at least 90% for each .py file.
+When writing the unit test, we should coverage the test at least 90% for each .py file. Until now, the users and events are already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
 
 
 ### Functional testing
