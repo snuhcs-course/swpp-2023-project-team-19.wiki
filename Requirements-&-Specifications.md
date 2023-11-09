@@ -77,17 +77,18 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Feature: **Sign up**
 * Actor: New user
 * Precondition: The user is not registered.
-* Trigger: The user clicks on the "Sign up" button.
+* Trigger: The user clicks on the "Register" button.
 * Scenario:
   1. The user fills in their name, email, password, and password confirmation.
-  2. The user clicks the "Sign up" button.
-  3. The user is redirected to the "Search" page.
+  2. The user uploads profile picture.
+  3. The user clicks the "Create account" button.
+  4. The user is redirected to the "Log-in" page.
 * Exception:
   1. The email has already existed.
   2. Password and password confirm fields do not match.
-  3. The user does not fill in all fields.
+  3. The user does not fill in all required fields.
 * Acceptance test:
-  1. Given that a new user wants to create a new account, when the user fills in user information and clicks on the "Sign up" button, the user will have a new account to log in and access the app.
+  1. Given that a new user wants to create a new account, when the user fills in user information and clicks on the "Create account" button, the user will have a new account to log in and access the app.
 
 ### Log-in page
 > As a registered user, I want to log in to my account so I can use all the app features.
@@ -98,19 +99,19 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Scenario:
   1. The user fills in their email and password.
   2. The user clicks the "Log in" button.
-  3. The user is redirected to the "Search" page.
+  3. The user is redirected to the "Home" page.
 * Exception:
   1. The email does not exist.
   2. Password input does not match with the registered email's password.
 * Acceptance test:
-  1. Given that a registered user wants to log in, when the user fills in user information and clicks on the "Log in" button, the user is logged in and sees the "Search" page.
+  1. Given that a registered user wants to log in, when the user fills in user information and clicks on the "Log in" button, the user is logged in and sees the "Home" page.
 
-### Search page
+### Home page
 > As a user who wants to join an event, I want to explore the events available so that I can choose what event to join.
 * Feature: **Explore available events**
 * Actor: User who wants to explore new available events randomly
 * Precondition: The user is logged in.
-* Trigger: After the user is logged in or navigates to the "Search" page
+* Trigger: After the user is logged in or navigates to the "Home" page
 * Scenario:
   1. The page displays a list of available events.
   2. The user scrolls down to explore more available events.
@@ -118,21 +119,21 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Exception:
   1. No available event at the moment.
 * Acceptance test:
-  1. Given that a user wants to see what events are available when the user navigates to the "Search" page, then a list of new available events should be shown on the page.  
+  1. Given that a user wants to see what events are available when the user navigates to the "Home" page, then a list of new available events should be shown on the page.  
   2. Given that a user wants to see the details of a specific event when the user clicks on an event, then the user should be able to navigate to the "Event Info" page.
 
 > As a user who is interested in joining specified events, I want to search for events using keywords, so that I can find events that I want.
 * Feature: **Search events**
 * Actor: User who wants to explore available events based on their interests
 * Precondition: The user is logged in.
-* Trigger: The user navigates to the "Search" page.
+* Trigger: The user navigates to the "Home" page and click on the "Search" button.
 * Scenario:
-  1. The user selects keywords to find matching available events.
+  1. The user selects or enters keywords to find matching available events.
   2. The events that matched the keywords are shown.
 * Exception:
   1. There is no event available at the moment.
 * Acceptance test:
-  1. Given that a user wants to find a specific event, when the user selects keywords of interest, the system will filter and show matching events on the display.
+  1. Given that a user wants to find a specific event, when the user selects or enters keywords of interest, the system will filter and show matching events on the display.
   2. Given that the user found an event he or she is interested in when the user clicks on an event among the search results, then the user is redirected to the “Event Info” page.
 
 ### Event Info Page [PARTICIPANT]
@@ -140,17 +141,18 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Feature: **View the details of an event and apply for joining**
 * Actor: User who wants to view the detailed info of a certain event and join the event
 * Precondition: The user is logged in.
-* Trigger: The user clicks on an event in the "Search" page.
+* Trigger: The user clicks on an event in the "Home" page.
 * Scenario:
   1. The page displays details of an event: title, date, location, number of people, language, and other descriptions.
-  2. The user scrolls to the bottom of the page and clicks on the "Apply" button to join the event.
-  3. The user fills in name and contact details as prompted, and clicks on the "Apply" button to send the application.
+  2. The user clicks on the "Register" button to join the event.
+  3. The user is redirected to "Application Form" page.
+  4. The user fills in contact details and message to host as prompted, and clicks on the "Send application" button to send the application.
 * Exception:
   1. The user does not fill in all the fields as required.
   2. The user is the organizer of the event.
 * Acceptance test:
-  1. Given that the user wants to apply for an event when the user clicks on the "Apply" button, then the user will be required to fill in name and contact details.
-  2. Given that the user needs to fill in the information, when the user fills in all the details and clicks on the "Apply" button, the "Application Successful" message is shown, and the user is redirected to the "Events" page.
+  1. Given that the user wants to register for an event when the user clicks on the "Register" button, then the user will be required to fill in contact details and message to host in "Application Form" page.
+  2. Given that the user needs to fill in the information, when the user fills in all the details and clicks on the "Send application" button, the "Application Successful" message is shown.
 
 > As a user who wants to withdraw from an event, I want to cancel the joined event, so I can remove my application from the event.
 * Feature: **Cancel a joined event**
@@ -159,15 +161,13 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Trigger: The user clicks on an event on the "Events" page.
 * Scenario:
   1. The page displays details of an event: title, date, location, number of people, language, and other descriptions.
-  2. The user scrolls to the bottom of the page and clicks on the "Cancel event" button to redraw the event.
-  3. The user is asked to confirm the cancellation and clicks on the “Yes” button to confirm cancellation.
-  4. A "Canceled success" message is shown, and the user is redirected to the "Events" page.
+  2. The user clicks on the "Withdraw" button to withdraw from the event.
+  3. A "Deleted successfully" message is shown.
 * Exception:
   1. The user is the organizer of the event.
 * Acceptance test:
-  1. Given that the user wants to withdraw from the event when the user clicks on the "Cancel event" button, then the user will be asked again for cancellation confirmation.
-  2. When the user clicks on the "Yes" button, the "Cancelled success" message is shown, and the user is redirected to the "Events" page.
-  3. Else, when the user clicks on the “No” button, then the user will stay on the “Event Info” page.
+  1. Given that the user wants to withdraw from the event when the user clicks on the "Withdraw" button.
+  2. The "Deleted successfully" message is shown.
 
 ### Event Info Page [ORGANIZER]
 > As a user who cannot host the event created, I want to delete the hosted event, so that I can remove the event from the list of “My events”.
@@ -177,15 +177,15 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Trigger: The user clicks on an event on the "Profile" page.
 * Scenario:
   1. The page displays details of an event: title, date, location, number of people, language, and other descriptions.
-  2. The user scrolls to the bottom of the page and clicks on the "Delete" button to delete the event.
+  2. The user clicks on the "Delete events" button to delete the event.
   3. The user is asked to confirm the deletion and clicks on the “Yes” button to confirm.
-  4. An "Event deleted" message is shown, and the user is redirected to the "Profile" page.
+  4. An "Deleted successfully" message is shown.
 * Exception:
   1.  None
 * Acceptance test:
-  1. Given that a user wants to cancel the event hosted, when the user clicks on the "Delete" button, the user will be asked again for confirmation.
-  2. When the user clicks on the "Yes" button, the "Event deleted" message is shown, and the user is redirected to the "Profile" page.
-  3. Else, when the user clicks on the “Nothe ” button, then the user will stay on the “Event Info” page.
+  1. Given that a user wants to cancel the event hosted, when the user clicks on the "Delete event" button, the user will be asked again for confirmation.
+  2. When the user clicks on the "Yes" button, the "Event deleted" message is shown.
+  3. Else, when the user clicks on the “No” button, then the user will stay on the “Event Info” page.
 
 > As a user who has created an event, I want to see the details of the event, so that I can accept/decline applications.
 * Feature: **View the details of an event, decide to accept/ decline**
@@ -193,13 +193,15 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Precondition: The user is logged in and is the organizer of the event.
 * Trigger: The user clicks on an event on the "Profile" page.
 * Scenario:
-  1. The page displays details of an event: title, date, location, number of people, language, other descriptions, and also the information of participants (contacts).
-  2. The user clicks on the "Accept" or "Decline" button.
+  1. The page displays details of an event: title, date, location, number of people, language, other descriptions.
+  2. The user clicks on "View participants" button at the bottom of the page and is redirected to "Applicants Info" page.
+  3. The page displays details of applicants: name, contacts, messages to host.
+  4. The user clicks on the "Approve" or "Reject" button.
 * Exception:
   1. There is no participant in the event.
 * Acceptance test:
   1. Given that the user wants to check the participant's list, when the user is on the “Event info” page as an organizer, then the user can see the list of participants and their info respectively.
-  2. Given that the user wants to accept or decline applications, when the user clicks on either the "Accept" or "Decline" buttons, the number of participants should be increased/decreased, and the participants will have their event status updated.
+  2. Given that the user wants to accept or decline applications, when the user clicks on either the "Approve" or "Reject" buttons, the number of participants should be increased/decreased, and the participants will have their event status updated.
 
 
 
@@ -208,16 +210,16 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Feature: **View the joined upcoming events**
 * Actor: User who wants to view the list of upcoming events that the user has applied for
 * Precondition: The user is logged in.
-* Trigger: The user navigates to the "Events" page or is redirected after applying for an event.
+* Trigger: The user navigates to the "Events" page.
 * Scenario:
-  1. The user clicks on the "Pending Events" tab.
+  1. The user clicks on the "Pending" tab.
   2. The page displays the list of upcoming events that the user has applied. 
-  3. The user clicks on the "Confirmed Events" tab.
+  3. The user clicks on the "Confirmed" tab.
   4. The page displays the list of upcoming events that the user has been accepted by the organizer.
 * Exception:
   1. The user does not have any upcoming events.
 * Acceptance test:
-  1. Given that a user wants to see his or her joined events when the user clicks on the "Pending Events" or "Confirmed Events" tab, the user can view the list of events that have been applied or accepted.
+  1. Given that a user wants to see his or her joined events when the user clicks on the "Pending" or "Confirmed" tab, the user can view the list of events that have been applied or accepted.
 
 
 ### Event Creation Page
@@ -225,15 +227,16 @@ Foreigners living in South Korea often face difficulties in joining recreational
 * Feature: **Create new event**
 * Actor: User who wants to organize a new event
 * Precondition: The user is logged in.
-* Trigger: The user navigates to the "Event Creation" page by clicking on the “+” button.
+* Trigger: The user navigates to the "Create" page by clicking on the “+” button.
 * Scenario:
   1. The page displays a form for creating a new event.
-  2. The user fills in required details such as title of event, date, location, number of people, etc.
+  2. The user fills in all required details such as title of event, date, location, number of people, etc.
+  3. The user clicks on the "Create" button and "Created successfully" message is shown.
 * Exception:
   1. The user does not fill in all required fields.
 * Acceptance test:
-  1. Given the user has filled in all the mandatory fields when the user clicks on the “Create” button, then the user should be redirected to the “Profile” page which shows the event created by the user.
-  2. The event created should be added to the available events list which is shown on the “Search” page.
+  1. Given the user has filled in all the mandatory fields when the user clicks on the “Create” button, then the user should be redirected to the “Created successfully” page.
+  2. The event created should be added to the available events list which is shown on the “Home” page.
 
 
 ### Profile Page
@@ -251,9 +254,9 @@ Foreigners living in South Korea often face difficulties in joining recreational
   1. Given the user wants to see events created by oneself when the user opens the "Profile" page, the user can see an overview of all events that are created by the user.
 
 ## Non-functional requirements
-* **Scalability**: At any time, 100 users can be logged in. 100 events can be created and joined. 
+* **Scalability**: Load balancer and horizontal scalability model.
 * **Security**: Customer data will be encrypted when stored and will not be accessible to third parties without customers consent. 
-* **Response Time**: Various actions such as creating, joining, and loading an event should be happened no more than 10 seconds.
+* **Response Time**: Various actions such as creating, joining, and loading an event should be happened no more than 5 seconds.
 
 ## User Interface Requirements
 ### Sign-up Page
