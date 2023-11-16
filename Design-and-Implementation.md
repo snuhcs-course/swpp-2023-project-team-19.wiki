@@ -160,11 +160,11 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report -m
 ```
-When writing the unit test, we should coverage the test at least 90%. Until now, the users and events are already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
+When writing the unit test, we should cover the test at least 90%. Until now, the users and events have already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
 
 
 ### Functional testing
-Each API will be tested independently for make sure it processing well. We will create a mock data for users, and events for functional testing via Postman.
+Each API will be tested independently to make sure it processing well. We will create mock data for users, and events for functional testing via Postman.
 
 ### Acceptance & integration testing
-We will produce the integration testing to make sure that components of the system working well together. 
+We will produce the integration testing to ensure that the components of the system work well together. We will also invite 10~20 international students to try out our app and ask for their testimony. 
