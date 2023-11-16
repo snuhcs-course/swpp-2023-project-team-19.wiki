@@ -115,12 +115,6 @@ Foreigners living in South Korea often face difficulties in joining recreational
   1. Given the user has filled in all the mandatory fields when the user clicks on the “Create” button, then the user should be redirected to the “Created successfully” page.
   2. The event created should be added to the available events list which is shown on the “Home” page.
 
-
-### Profile Page
-> As a user who has created event(s), I want to check the events that I have created so that I have an overview of my events.
-* Acceptance test:
-  1. Given the user wants to see events created by oneself when the user opens the "Profile" page, the user can see an overview of all events that are created by the user.
-
 ## Non-functional requirements
 * **Scalability**: Load balancer and horizontal scalability model.
 * **Security**: Customer data will be encrypted when stored and will not be accessible to third parties without customer consent. 
