@@ -126,8 +126,6 @@ The user interface components, like the page views, will be created using Java w
 | api/application/by_event/:event_id | Retrieve list of applications by user_id (applicant) | x | x | Delete applications by event id
 | api/application/check/:user_id/:event_id | Check whether user has applied for this event or not | x | x | Delete application |
 | api/application/accept/:application_id | x | Update request status in application | x | x | x |
-| api/search/:parameter | Retrieve a list of available events based on the user parameter | x | x | x |
-| api/eventinfo/map | Retrieve a map for an event by querying an external service | x | x | x |
 
 # 3. Implementation Details
 ## 3.1 External API
