@@ -4,7 +4,7 @@
 | -------- | ------- | ------- |
 | [Rev 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/670574620e7f575828957e4bea778c2d5ab2c8b8) | 2023-10-08 | Initial version |
 | [Rev 2.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/fdad7bd7ba25e668c7591f5b4900a5afc10c4e5d) | 2023-10-22 | Updated view for login, signup and event creation page. Updated frontend class diagram. |
-| [Rev 3.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/87541c7378d9f549384242711ec0e582ff64b91c) | 2023-11-05 | Updated system architecture, updated the DB diagram, backend API & Moving the Views part to Requirements and Specifications |
+| [Rev 3.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/87541c7378d9f549384242711ec0e582ff64b91c) | 2023-11-05 | Updated frontend relation diagrams, system architecture, updated the DB diagram, backend API & Moving the Views part to Requirements and Specifications |
 | Rev 4.0 | 2023-11-19 | Updated the DB diagram, backend API, external API | 
 # 1. System Architecture
 [[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png]]
@@ -27,85 +27,24 @@ The user interface components, like the page views, will be created using Java w
 ## 2.2 Frontend Design
 
 ### **Frontend Relations**
+[Full frontend relation](https://miro.com/app/board/uXjVNNTnb2s=/)
+#### Authentication
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20authentication.jpg)
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Frontend_class_diagram.png]]
+#### Home
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Home.jpg)
 
-### Frontend Algorithms:
+#### Event Creation
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Event%20Creation.jpg)
 
-1. SignUpActivity
-   - `onSignUp(email: string, password: string)`: Create a new user. If an email already exists or the email/password does not satisfy requirements, notify user to re-enter email/password. If sign up is successful, redirect to the search home page.
-   - `onUploadProfilePicture()`: User select their own avatar for uploading image
+#### Event Info
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Event%20Info.jpg)
 
+#### EventHome
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Events.jpg)
 
-2. LoginActivity
-   - `isLoggedIn()`: Check if user is logged in.
-   - `onClickLoginButton(email: string, password; string)`: User login with email and password. If email and password do not match with any user, notify user that login is failed. If lofin is successful, redirect to home page.
-   - `onClickSignUpButton()`: Redirect to sign up page.
-
-3. Header
-
-4. FragHome
-   - `onNavigationItemSelected(): Redirect to eventSearch/ eventCreatActivity/ eventHome/ profileHome
-
-5. EventSearch
-   - `onClickFilterButton()`: Open the filter tab.
-   - `onClickEventIcon()`: Open the postApply page.
-
-6. EventCardView
-   - `onClickEventIcon()`: Redirect to corresponding post apply page.
-
-7. EventCreateActivity
-   - `isLoggedIn()`: Check if user is logged in.
-   - `onClickCreateButton()`: Create post with data input by user. Notify user when required fields are empty. Confirm with user whether if they want to create the event If create is successful, show create successful message.
-   - `onClickUploadImgButton()`: User can select their own event image from their device.
-
-
-8. EventInfo
-   - `onRegisterEvent()`: Redirect to the Application Form.
-   - `onViewApplicants()`: View the number of users that registered this event. 
-   - `onDeleteEvent()`: Delete event from the database. 
-  
-
-9. EventJoined
-   * `onClickCancelButton()`: Cancel application of the user. If cancellation is successful, show cancelled successful message.
-
-10. EventDetail
-    * `onClickDeleteButton()`: Delete event that was created by the user. If deletion is successful, show deleted successful message.
-
-11. CreateSuccessful
-    * `onClickExitButton()`: Redirect to profile home page.
-
-12. ApplicationForm
-    * `onSendApplicationEvent()`: Send application with data input by user to the host of the event. Notify user when required fields are empty. If send is successful, show application successful message.
-
-13. ApplicationList
-    * `onClickAcceptButton()`: Host accept the participant to the event. Status of participant will change from pending to confirmed.
-    * `onClickDeclineButton()`: Host decline the participant to the event. Status of participant will change from pending to decline. Event will be removed from the participant's pending event list.
-
-14. Application
-
-15. ApplicationSuccessful
-    * `onClickExitButton()`: Redirect to event home page.
-
-16. EventHome
-    * `isLoggedIn()`: Check if user is logged in.
-    * `onClickPendingButton()`: Show corresponding pending event(s).
-    * `onClickConfirmedButton()`: Show corresponding confirmed event(s)
-    * `onClickEventIcon()`: Redirect to corresponding joinedEvent page.
-
-17. JoinedEventCancel
-    * `onClickExitButton()`: Redirect to event home page.
-
-18. ProfileHome
-    * `isLoggedIn()`: Check if user is logged in.
-    * `onClickEventIcon()`: Redirect to corresponding postDetail page.
-    * `onClickLogoutButton()`: Log user out and redirect to Login page.
-
-19. HostedEventDelete
-    * `onClickExitButton()`: Redirect to profile home page.
-
-20. Filter
-    * `onClickSearchButton()`: Redirect to search home page with event result matching the filter chosen by user.
+#### Profile
+![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Profile.jpg)
 
 ## 2.3 Backend
 
