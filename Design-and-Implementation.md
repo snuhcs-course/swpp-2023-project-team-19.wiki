@@ -122,6 +122,7 @@ The user interface components, like the page views, will be created using Java w
 | api/events/one/:pk | Get list of event | x | Update event information | Delete an event |
 | api/events/by_id/:user_id/ | Retrieve a list of events based on the user_id which is used at myEvent page | x | x | Delete an event by id |
 | api/application/ | Retrieve a list of all applications | User can create a new application | x | x |
+| api/application/by_user/:user_id/ | Retrieve a list of application based on user id | x | x | x |
 | api/application/one/:pk | Retrieve an application detail | x | Update an application detail | Delete an application detail |
 | api/application/by_event/:event_id | Retrieve list of applications by user_id (applicant) | x | x | Delete applications by event id
 | api/application/check/:user_id/:event_id | Check whether user has applied for this event or not | x | x | Delete application |
