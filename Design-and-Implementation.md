@@ -131,8 +131,22 @@ The user interface components, like the page views, will be created using Java w
 
 # 3. Implementation Details
 ## 3.1 External API
-- Naver Map API [https://navermaps.github.io/maps.js.ncp/docs/index.html](https://navermaps.github.io/maps.js.ncp/docs/index.html)
-- 주소기반산업지원서비스 [https://business.juso.go.kr/addrlink/openApi/apiExprn.do](https://business.juso.go.kr/addrlink/openApi/apiExprn.do)
+### Naver Map API
+#### Documentation Link: [Naver Map API Documentation](https://www.ncloud.com/product/applicationService/maps)
+
+We conducted research on various map services APIs and ultimately decided to use the Naver Map API. The reason for this choice was that it provides high-quality map services in Korea and offers a wide range of features for mobile applications, making it easy to use for foreigners when using map services. Thus, it's most suitable map service for our application.
+
+In our application, we used two services including [Mobile Dynamic Map Android SDK](https://guide.ncloud-docs.com/docs/en/maps-android-sdk) and [Reverse Geocoding API](https://guide.ncloud-docs.com/docs/en/maps-reversegeocoding-api)
+
+#### [Mobile Dynamic Map Android SDK](https://guide.ncloud-docs.com/docs/en/maps-android-sdk)
+Mobile Dynamic Map Android SDK is a development tool for Android mobile devices. It provides various classes and methods that allow users to utilize NAVER Maps in their apps.
+
+With the Mobile Dynamic Map Android SDK, organizers can easily visualize and select the correct event location on a map, when they create a new event. On the other hand, participant can also see the exact location on the map, so they can go to the event easily beside the event location address.
+
+#### [Reverse Geocoding API](https://guide.ncloud-docs.com/docs/en/maps-reversegeocoding-api)
+Reverse Geocoding API is a service provided by NAVER Maps, which allows users to convert map coordinate values into address information such as lot number, street name, jurisdiction, and administrative district. This service utilizes the HTTP GET method and is available in REST format.
+
+As the organizer chooses the location for their event on a map, we have implement a feature that allows them to pick the location. Normally, this feature returns the latitude and longitude of the selected location. In addition, we have improved this feature by incorporating the Reverse Geocoding API. This API automatically converts the selected latitude and longitude coordinates into useful address information such as city, district, and wards. To enhance user experience, we also allow organizer adding more information to the address information which can be missed from the service API, for example, building number, room number, etc. 
 
 # 4. Testing Plan
 
