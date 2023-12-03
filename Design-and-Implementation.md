@@ -111,12 +111,12 @@ Currently, the test for each app is written in `tests.py` in each app directory.
 
 To run the test, you can use the following command:
 ```
-coverage run manage.py test users events
+coverage run manage.py test backend users events applications
 ```
 
 To check the coverage of the test, you can use the following command:
 ```
-coverage report -m
+coverage report
 ```
 When writing the unit test, we should cover the test at least 90%. Until now, the users and events have already implemented unit testing with coverage more than 90%.
 
