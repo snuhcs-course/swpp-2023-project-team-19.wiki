@@ -8,7 +8,7 @@
 | [Rev 4.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/feaa76bac88365068f1e461389cfa22381e97fbf) | 2023-11-19 | Updated the DB diagram, backend API, external API | 
 | Rev 5.0 | 2023-12-03 | Updated the System Architecture diagram, external API | 
 # 1. System Architecture
-![KakaoTalk_Photo_2023-12-03-14-53-07-1](https://github.com/snuhcs-course/swpp-2023-project-team-19/assets/113524113/5f948ecb-dc01-4400-9769-4605542eab4e)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/assets/113524113/5f948ecb-dc01-4400-9769-4605542eab4e" width=80% height=80%>
 
 
 The provided diagram illustrates the system architecture for the application "GatherNow."
@@ -31,22 +31,23 @@ The user interface components, like the page views, will be created using Java w
 ### **Frontend Relations**
 [Full frontend relation](https://miro.com/app/board/uXjVNNTnb2s=/)
 #### Authentication
-![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20authentication.jpg)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20authentication.jpg" width=100% height=100%>
 
 #### Home
-![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Home.jpg)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Home.jpg" width=70% height=70%>
 
 #### Event Creation
-![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Event%20Creation.jpg)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Event%20Creation.jpg" width=60% height=60%>
 
 #### Event Info
 ![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Event%20Info.jpg)
 
 #### EventHome
-![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Events.jpg)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Events.jpg" width=30% height=30%>
 
 #### Profile
-![](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Profile.jpg)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/GatherNow%20Frontend%20Diagram%20-%20Profile.jpg" width=30% height=30%>
+
 
 ## 2.3 Backend
 
