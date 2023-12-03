@@ -130,13 +130,15 @@ A new user can register a new account via the Sign Up page. This page includes t
 * Uploading their own avatar
 After the user registers successfully, it will navigate to the search Page.
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/RegisterFlow.png]]
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/RegisterFlow.png" width=100% height=100%>
+
 
 ### Log-in Page
 
 Registered user can access their accounts through the Login Page by entering their email and password. If the provided email and password are correct, they will be redirected to the search page. In case of incorrect login credentials, a notification indicating the login failure will be shown along with pertinent information. If the user doesn't have an account yet, the user can click to Sign up for redirect to the Sign Up page.
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/LoginFlow.png]]
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/LoginFlow.png" width=100% height=100%>
+
 
 ### Search Page
 
@@ -154,16 +156,18 @@ After user clicks on the event in the Search page, this event info page displays
 
 This page displays a list of upcoming events that are registered by user. The user navigates to the Event page after applying for an event. The user can see the list of upcoming events in two types including Pending events (still need approve from the organizer) and Confirmed events (already approved from the organizer).
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventsHome.png]]
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/EventsHome.png" width=60% height=60%>
+
+
 
 ### Event Creation Page 
 
 The user can visit this page via the '+' button at the bottom or redirect from the profile page when the user doesn't organize any event. This page displays a form for creating a new event. They can select some of beautiful icons for event and fill in the event name, event number, date, time, duration, language, price, location and description. Then, they click on 'create' for creating the event and it will show a confirmation view of creating event. Finally, it will shows a view to confirm that event is created successfully.
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/CreateEventFlow.png]]
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/CreateEventFlow.png" width=60% height=60%>
 
 ### Profile Page
 
 The user (organizer) who wants to view the events created can visit this page via the profile button at the bottom of the app. This page displays a list of events created by this user with some information including event name, languages, time, number of people, and location. When the user wants to view more detailed information, it will re-direct to the event info page (organizer) for viewing these information for each event.
 
-[[https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Profile.png]]
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/Profile.png" width=50% height=50%>
