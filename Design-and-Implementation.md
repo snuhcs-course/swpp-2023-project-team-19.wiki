@@ -5,14 +5,15 @@
 | [Rev 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/670574620e7f575828957e4bea778c2d5ab2c8b8) | 2023-10-08 | Initial version |
 | [Rev 2.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/fdad7bd7ba25e668c7591f5b4900a5afc10c4e5d) | 2023-10-22 | Updated view for login, signup and event creation page. Updated frontend class diagram. |
 | [Rev 3.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/87541c7378d9f549384242711ec0e582ff64b91c) | 2023-11-05 | Updated frontend relation diagrams, system architecture, updated the DB diagram, backend API & Moving the Views part to Requirements and Specifications |
-| Rev 4.0 | 2023-11-19 | Updated the DB diagram, backend API, external API | 
+| [Rev 4.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/feaa76bac88365068f1e461389cfa22381e97fbf) | 2023-11-19 | Updated the DB diagram, backend API, external API | 
+| Rev 5.0 | 2023-12-03 | Updated the System Architecture diagram, external API | 
 # 1. System Architecture
 ![KakaoTalk_Photo_2023-12-03-14-53-07-1](https://github.com/snuhcs-course/swpp-2023-project-team-19/assets/113524113/5f948ecb-dc01-4400-9769-4605542eab4e)
 
 
-The provided diagram illustrates the system architecture for the application "Gather Now."
+The provided diagram illustrates the system architecture for the application "GatherNow."
 
-The user interface components, like the page views, will be created using Java within Android Studio. The backend infrastructure, including the backend server, is deployed on Azure server. For data storage, the system relies on MySQL, with the database deployed on Azure Database for MySQL - Flexible Server at https://dbgathernow.mysql.database.azure.com/. Additionally, external services, such as Naver Map and Korea Address Search, will be integrated to offer location-based services to users.
+The user interface components, like the page views, will be created using Java within Android Studio. The backend infrastructure, including the backend server, is deployed on Azure server. For data storage, the system relies on MySQL, with the database deployed on Azure Database for MySQL - Flexible Server at https://dbgathernow.mysql.database.azure.com/. Additionally, external services, such as Naver Map and Papago Translate service, will be integrated to offer location-based and address translation services to users.
 
 # 2. Class Diagrams and Data Models
 ## 2.1 Database Models
@@ -87,16 +88,19 @@ Reverse Geocoding API is a service provided by NAVER Maps, which allows users to
 
 As the organizer chooses the location for their event on a map, we have implement a feature that allows them to pick the location. Normally, this feature returns the latitude and longitude of the selected location. In addition, we have improved this feature by incorporating the Reverse Geocoding API. This API automatically converts the selected latitude and longitude coordinates into useful address information such as city, district, and wards. To enhance user experience, we also allow organizer adding more information to the address information which can be missed from the service API, for example, building number, room number, etc. 
 
+### Papago Text Translation API
+#### Documentation Link: [Papago Text API Documentation](https://guide.ncloud-docs.com/docs/en/papagotranslation-api)
+Papago Text Translation API is integrated into the app to translate the address to English address so that it is more readable for people who does not know Korean language. Since Naver Map API is not offering English address, translation API is chosen to translate the Korean address. However, the address might be inaccurate due to the translation, hence we implemented the linkage between our app to Naver Map to ensure the user can find the correct location of the events. The user will be redirected to Naver Map directly when they click on the location address showed in the app so that they can find the event location easily. 
+
+
 # 4. Testing Plan
 
 ### Unit testing
-For every component and module, we will write the unit test and use the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
+For every component and module, we wrote the unit test and used the testing framework for automatically testing the code coverage. We will create, run the automatically testing in Android Studio and get the analyze result and also doing Django unit test for back-end side. 
 The analyze result would be achieved at least 90% for unit testing.
 
 ### Frontend Testing
-This project has configured the setting for unit testing for implementing unit testing on frontend side. We configured mockito and espresso for project.
-
-
+This project has configured the setting for unit testing for implementing unit testing on frontend side. We configured mockito for unit testing and espresso for instrumented test in this project. 
 
 ### Backend Testing
 Currently, the test for each app is written in `tests.py` in each app directory. Thus, we have
@@ -113,11 +117,11 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report -m
 ```
-When writing the unit test, we should cover the test at least 90%. Until now, the users and events have already implemented unit testing with coverage of 95% as [PR#29](https://github.com/snuhcs-course/swpp-2023-project-team-19/pull/29)
+When writing the unit test, we should cover the test at least 90%. Until now, the users and events have already implemented unit testing with coverage more than 90%.
 
 
 ### Functional testing
 Each API will be tested independently to make sure it processing well. We will create mock data for users, and events for functional testing via Postman.
 
 ### Acceptance & integration testing
-We will produce the integration testing to ensure that the components of the system work well together. We will also invite 10~20 international students to try out our app and ask for their testimony. 
+We will produce the integration testing to ensure that the components of the system work well together. We will also invite 10 international students living in South Korea to try out our app and ask for their testimony. 
