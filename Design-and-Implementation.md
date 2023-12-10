@@ -118,7 +118,8 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report
 ```
-When writing the unit test, we should cover the test at least 90%. Finally, the unit test for backend has coverage of 95%. 
+
+Our goal was to ensure that our unit tests cover at least 90% of our backend code. Through diligent testing practices, we have exceeded this goal, reaching a coverage percentage of 95%. This high level of coverage assures the robustness and reliability of our backend services.
 
 
 ### Functional testing
