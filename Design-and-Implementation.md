@@ -8,7 +8,8 @@
 | [Rev 4.0](https://github.com/snuhcs-course/swpp-2023-project-team-19/wiki/Design-and-Implementation/feaa76bac88365068f1e461389cfa22381e97fbf) | 2023-11-19 | Updated the DB diagram, backend API, external API | 
 | Rev 5.0 | 2023-12-03 | Updated the System Architecture diagram, external API | 
 # 1. System Architecture
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png" width=80% height=80%>
+
+![SystemArchitecture](https://github.com/snuhcs-course/swpp-2023-project-team-19/blob/main/docs/images/System_architecture.png)
 
 
 The provided diagram illustrates the system architecture for the application "GatherNow."
