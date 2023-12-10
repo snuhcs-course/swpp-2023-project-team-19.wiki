@@ -118,7 +118,7 @@ To check the coverage of the test, you can use the following command:
 ```
 coverage report
 ```
-When writing the unit test, we should cover the test at least 90%. Until now, the users and events have already implemented unit testing with coverage more than 90%.
+When writing the unit test, we should cover the test at least 90%. Finally, the unit test for backend has coverage of 95%. 
 
 
 ### Functional testing
